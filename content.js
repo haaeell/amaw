@@ -35,7 +35,7 @@ window.CONTENT = {
     {question:'Apa harapanmu untuk kita?',answer:'Aku berharap kita selalu punya alasan untuk saling memilih, saling memahami, dan terus memperbaiki diri. Semoga suatu hari nanti kita nggak perlu berjauhan lagi.'}
   ],
   welcome: 'Welcome, {player}! Enjoy your little adventure, sayang.',
-  help: 'Cari lima hati di sepanjang jalan. Lompat batang dengan Spasi / tombol ⤴ di HP; E / tombol ♡ untuk membaca hati. Geser layar untuk memutar kamera.',
+  help: 'Cari lima hati di sepanjang jalan. Lewati batang kayu: lompat (Spasi / tombol ⤴ di HP) atau jalan di sampingnya; E / tombol ♡ untuk membaca hati. Geser layar untuk memutar kamera.',
   fountainMessages: [
     'Istirahat sebentar ya, bebe. Nggak perlu buru-buru.',
     'Bagus ya tempatnya? Kapan-kapan kita cari tempat seperti ini buat jalan-jalan berdua.',
