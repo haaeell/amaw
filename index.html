@@ -126,7 +126,7 @@
     <section class="screen off" id="end" role="dialog" aria-modal="true" aria-labelledby="endTitle"><div class="modal-card birthday"><div class="modal-content"><div class="seal">🎂</div><div class="modal-note">You found every little piece of love</div><h2 id="endTitle"></h2><div class="cake-art cake-preview" id="cakePreview" role="img" aria-label="Kue ulang tahun"><span class="cake-plate"></span><span class="cake-bottom"></span><span class="cake-top"></span><span class="cake-candles"></span></div><p id="endText"></p><figure class="couple-photo" id="couplePhoto" hidden><img src="couple.webp" alt="Ilustrasi Amaw dan Hael berdiri bersama" width="640" height="800" loading="lazy"><figcaption>Kenangan kita ♡</figcaption></figure><div class="letter" id="endLetter"></div><button class="start-btn" id="blowBtn">Tiup lilin 🎂</button><button class="secondary" id="replayBtn">Main lagi ♡</button><button class="secondary" id="closeEndBtn">Lihat dunianya</button><div class="footer-sign" id="endSign"></div></div></div></section>
   <div id="fallback"><h2>Browser belum mendukung WebGL</h2><p>Game membutuhkan browser yang mendukung WebGL (Chrome, Safari, Firefox atau Edge versi terbaru).</p></div>
 </div>
-<script src="content.js?v=3"></script>
+<script src="content.js?v=4"></script>
 <script>
 (()=>{'use strict';
   const $=id=>document.getElementById(id);
@@ -228,7 +228,7 @@
    try{const saved=JSON.parse(localStorage.getItem('amaw-little-universe-v1')||'[]');if(Array.isArray(saved))state.collected=[...new Set(saved.filter(n=>Number.isInteger(n)&&n>=0&&n<cfg.total))];}catch(e){}
    function save(){try{localStorage.setItem('amaw-little-universe-v1',JSON.stringify(state.collected));}catch(e){}}
    const characters={};
-   for(const name of ['amaw','hael'])Promise.all([fetch(name+'.bin?v=6'),fetch(name+'.json?v=6')]).then(async ([geometry,parts])=>{
+   for(const name of ['amaw','hael'])Promise.all([fetch(name+'.bin?v=7'),fetch(name+'.json?v=7')]).then(async ([geometry,parts])=>{
      if(!geometry.ok||!parts.ok)throw Error('Karakter '+name+' tidak tersedia');
      const [bytes,groups]=await Promise.all([geometry.arrayBuffer(),parts.json()]);
      if(bytes.byteLength%36)throw Error('Geometri karakter tidak valid');
@@ -240,9 +240,9 @@
    // V2: indexed original Meshy mesh, reference texture, and continuous limb skinning.
    for(const name of ['amaw','hael']){
      const base='characters_v2/'+name;
-     const load=(url,kind)=>fetch(url+'?v=3').then(r=>{if(!r.ok)throw Error(url);return r[kind]();});
+     const load=(url,kind)=>fetch(url+'?v=4').then(r=>{if(!r.ok)throw Error(url);return r[kind]();});
      const image=new Image();
-     const imageReady=new Promise((resolve,reject)=>{image.onload=()=>resolve(image);image.onerror=reject;image.src=base+'.png?v=3';});
+     const imageReady=new Promise((resolve,reject)=>{image.onload=()=>resolve(image);image.onerror=reject;image.src=base+'.png?v=4';});
      Promise.all([load(base+'.vertices','arrayBuffer'),load(base+'.indices','arrayBuffer'),load(base+'.json','json'),imageReady]).then(([vertices,indices,meta,photo])=>{
        if(meta.stride!==64||vertices.byteLength!==meta.vertices*64||indices.byteLength!==meta.indices*4||meta.indices%3)throw Error('Invalid V2 character data');
        const indexData=new Uint32Array(indices);for(const i of indexData)if(i>=meta.vertices)throw Error('Invalid V2 index');
