@@ -35,7 +35,7 @@ window.CONTENT = {
     {question:'Apa harapanmu untuk kita?',answer:'Aku berharap kita selalu punya alasan untuk saling memilih, saling memahami, dan terus memperbaiki diri. Semoga suatu hari nanti kita nggak perlu berjauhan lagi.'}
   ],
   welcome: 'Welcome, {player}! Enjoy your little adventure, sayang.',
-  help: 'Cari lima hati di sepanjang jalan. Lewati batang kayu: lompat (Spasi / tombol ⤴ di HP) atau jalan di sampingnya; E / tombol ♡ untuk membaca hati. Geser layar untuk memutar kamera.',
+  help: 'Gerak: joystick, WASD, atau tombol panah di keyboard. Lari: tarik joystick sampai penuh, tahan tombol Lari, atau Shift. Lompat: tombol ⤴ / Spasi. Interaksi: tombol ♡ / E / tap objeknya langsung. Kamera: geser layar untuk memutar, cubit untuk zoom, tombol ⊙ untuk kembali ke tengah. Tap tanah untuk berjalan ke sana. Buka 🧭 Our Little Adventure untuk semua aktivitas & panduan. Lewati batang kayu dengan melompat atau jalan di sampingnya.',
   fountainMessages: [
     'Istirahat sebentar ya, bebe. Nggak perlu buru-buru.',
     'Bagus ya tempatnya? Kapan-kapan kita cari tempat seperti ini buat jalan-jalan berdua.',
@@ -85,6 +85,40 @@ window.CONTENT = {
     'Dia minta dielus lagi tuh, sayang.',
     'Lucu banget ya? Tapi masih lucuan kamu sedikit, hehe.'
   ],
+  // Objective, tutorial Hael, dan bantuan cerdas. Edit teksnya di sini saja.
+  objectives: {
+    meetHael: {title:'Sapa Hael ♡', desc:'Dekati Hael lalu sapa dia.'},
+    hearts: {title:'Temukan 5 hati ♡', desc:'Ikuti jalan setapak dan temukan hati-hati yang bercahaya.'},
+    birthday: {title:'Kejutan Ulang Tahun ♡', desc:'Semua hati sudah terkumpul! Pergi ke jembatan pink, ada kejutan kecil menunggumu.'},
+    garden: {title:'Memory Garden 🌸', desc:'Lewati gerbang di ujung jembatan menuju taman kenangan kita.'},
+    memories: {title:'Discover Our Memories', desc:'Sentuh bunga-bunga kenangan sampai semuanya mekar.'},
+    secret: {title:'Bunga Emas Rahasia ✧', desc:'Ada satu bunga istimewa yang menunggu di taman.'},
+    catchLove: {title:'Catch My Love 💖', desc:'Sapa Hael lalu pilih Catch My Love dari menunya.'},
+    enjoy: {title:'Enjoy Our Little Universe', desc:'Semua sudah kamu jelajahi. Bersantai saja di taman kita ♡'}
+  },
+  tutorialTitles: ['Ayo jalan dulu 🚶‍♀️','Jalan ke Hael ♡','Sapa Hael dengan Interaksi','Ikuti penunjuk tujuan','Buka Our Little Adventure'],
+  tutorialLines: [
+    'Hai sayang! Geser joystick ini buat jalan ya. Di komputer pakai WASD. Coba jalan sebentar.',
+    'Nah! Sekarang jalan ke arah aku ya, sayang.',
+    'Sudah sampai! Kalau mau ngobrol atau main sama aku, tekan tombol Interaksi — atau tap aku langsung.',
+    'Lihat hati bercahaya itu? Ikuti pin dan panah penunjuknya ya, sayang. Dekati sampai dekat.',
+    'Terakhir, tombol kompas ini membuka Our Little Adventure. Di sana ada semua aktivitas kita.',
+    'Kamu sudah bisa semuanya, sayang! Kalau bingung, tekan tombol kompas — atau panggil aku lewat Guide Me ♡'
+  ],
+  assistLines: {
+    hearts: ['Bingung mau ke mana? Ikuti pin hati itu ya, sayang.','Hati berikutnya bercahaya di sepanjang jalan. Pelan-pelan saja, aku temenin.'],
+    finale: ['Coba deketin jembatan pink itu, sayang. Ada kejutan kecil di sana.'],
+    meetHael: ['Aku di sini, sayang. Jalan ke arah aku ya.'],
+    garden: ['Mau lihat taman kenangan kita? Lewat gerbang di ujung jembatan ya.'],
+    memories: ['Bunga kenangan kita masih ada yang belum mekar. Dekati yang bercahaya ya.'],
+    secret: ['Ada satu bunga emas istimewa di taman. Dekati ya, sayang.'],
+    catchLove: ['Ada permainan seru nih, mau coba? Sapa aku lalu pilih Catch My Love.'],
+    enjoy: ['Santai saja ya, sayang. Taman ini selalu terbuka buat kita berdua.']
+  },
+  assistDirection: 'Tujuannya di {dir} sana, sayang. Ayo, aku temenin ♡',
+  guideLead: 'Ayo, ikut aku ya, sayang ♡',
+  guideWait: 'Aku tunggu di sini ya ♡',
+  guideArrived: 'Sampai! Ini tempatnya, sayang ♡',
   memories: [
     {title:'01 — Your Smile',icon:'🌸',photo:'',text:'Aku suka lihat kamu senyum, apalagi kalau aku yang bikin kamu senyum. Semoga kamu selalu punya banyak alasan untuk bahagia ya, cantik.'},
     {title:'02 — Our Little Moments',icon:'💗',photo:'',text:'Aku selalu senang menghabiskan waktu sama kamu. Entah itu makan bareng, jalan-jalan, ngobrol, atau sekadar duduk berdua. Hal-hal sederhana seperti itu yang sering bikin aku kangen.'},
