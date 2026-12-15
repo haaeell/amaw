@@ -42,7 +42,7 @@ Buka **`content.js`** di editor teks. Semua teks cerita dan musik yang bisa diga
 - `player` dan `from` = nama penerima dan pengirim.
 - `age` = angka lilin di kue, default `25`.
 - `candleConversation` = ucapan Hael dan balasan Amaw setelah tombol **Jawab Hael ♡** ditekan.
-- `intro`, `ending`, `letter`, `welcome`, `questStart`, `questFinish`, `help` = tulisan pembuka, penutup, petunjuk, dan misi. `{player}` dan `{remaining}` adalah penanda yang akan diganti otomatis.
+- `openingTitle`, `openingSubtext`, `openingEyebrow`, `letterGreeting`, `letterLines`, `letterSignoff`, `enterLabel`, `continueLabel`, `tapHint` = teks layar pembuka (amplop & surat typewriter); `ending`, `letter`, `welcome`, `questStart`, `questFinish`, `help` = tulisan penutup, petunjuk, dan misi. `{player}` dan `{remaining}` adalah penanda yang akan diganti otomatis.
 - `memories` = lima pesan hati; ubah `title`, `icon`, `text`, dan `photo`. Pertahankan lima entri. Isi `photo:'foto-1.jpg'` pada hati pertama setelah menaruh file foto di folder yang sama (atau gunakan `foto/foto-1.jpg` untuk subfolder). Jika kosong atau file tidak ditemukan, kartu menampilkan foto placeholder bernomor.
 - `fountainMessages` = pesan air mancur.
 - `haelGreeting` = ucapan Hael sebelum kejutan ulang tahun.

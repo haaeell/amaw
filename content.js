@@ -10,7 +10,20 @@ window.CONTENT = {
   ],
   musicGame: 'main.mp3',
   musicGift: 'kado.mp3',
-  intro: 'Hai, sayang! Aku punya kejutan kecil buat kamu. Tapi sebelum itu, ayo kita main dulu.',
+  // Teks layar pembuka (amplop & surat). Edit di sini saja.
+  openingTitle: 'Amaw’s Little Universe',
+  openingSubtext: 'Of all the universes, I’m glad we exist in the same one.',
+  openingEyebrow: 'A little world, made with love',
+  letterGreeting: 'Hai, Amaw,',
+  letterLines: [
+    'Aku mungkin belum bisa memberikan seluruh dunia untukmu.',
+    'Jadi, aku membuatkan satu dunia kecil yang hanya menjadi milik kita berdua.',
+    'Mau menjelajahinya bersamaku?'
+  ],
+  letterSignoff: '— Hael ♡',
+  enterLabel: 'Enter Our Universe ✧',
+  continueLabel: 'Continue Our Journey',
+  tapHint: 'Tap the letter to open ♡',
   ending: 'Happy birthday, sayang. Semoga di umur 25 ini kamu lebih banyak bahagianya, lebih sedikit sedihnya, selalu sehat, dan dimudahkan dalam segala hal yang sedang kamu perjuangkan. Semoga makin sayang juga sama aku, hehe.',
   letter: 'Terima kasih ya, sayang, sudah hadir dan menjadi bagian dari hidup aku. Aku senang bisa berbagi banyak hal sama kamu, dari cerita sederhana sampai rencana masa depan. Aku mungkin masih punya banyak kekurangan, tapi aku ingin terus belajar menjadi pasangan yang lebih baik buat kamu. Semoga kita bisa merayakan banyak ulang tahun bersama. I love you, bebe.',
   questStart: 'Masih ada {remaining} hati yang harus kamu temukan. Semangat ya, cantik!',
