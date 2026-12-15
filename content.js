@@ -61,6 +61,17 @@ window.CONTENT = {
       'Aku sayang kamu, tau.'
     ]
   },
+  // Mini game Catch My Love. Edit dialognya di sini saja.
+  catchIntroLine: 'Katanya kamu sayang banget sama aku. Coba tangkap semua hati dari aku, bisa nggak?',
+  catchEncouragements: [
+    'Ayo sayang, tangkap cintaku!',
+    'Eh, yang itu jangan sampai lepas!',
+    'Pinter banget pacar aku.',
+    'Banyak banget ya cinta aku buat kamu.',
+    'Semangat, sayang!'
+  ],
+  catchEndingLine: 'Kamu mungkin cuma bisa menangkap beberapa hati tadi. Tapi rasa sayang aku ke kamu nggak bisa dihitung, karena nggak ada habisnya.',
+  catchEggLine: "You don't need to catch my heart, Amaw. It's already yours.",
   headPatLines: [
     'Pinter banget sayang aku.',
     'Capek ya? Sini aku elus kepalanya.',

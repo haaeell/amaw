@@ -148,7 +148,7 @@
     #hugCaption{position:absolute;z-index:7;bottom:18%;left:50%;transform:translateX(-50%);max-width:calc(100% - 24px);padding:12px 22px;border:1px solid #fff;border-radius:999px;background:#fff4f8e8;color:#914c78;font:italic clamp(15px,4vw,21px) Georgia,serif;text-align:center;pointer-events:none}#hugCaption[hidden]{display:none}
     #blowCaption{position:absolute;z-index:7;transform:translate(-50%,-100%);width:max-content;max-width:min(260px,calc(100% - 24px));padding:12px 17px;border:1px solid #fff;border-radius:18px 18px 18px 4px;background:#fff4f8ed;color:#914c78;font:italic clamp(14px,3vw,18px)/1.4 Georgia,serif;text-align:center;box-shadow:0 8px 25px #9b588052;pointer-events:none}#blowCaption:after{content:'';position:absolute;bottom:-9px;left:24px;border-top:10px solid #fff4f8ed;border-right:10px solid transparent}#blowCaption[hidden],#answerHaelBtn[hidden]{display:none}#answerHaelBtn{position:absolute;z-index:8;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border:1px solid #fff;border-radius:15px;background:#b95189;color:white;padding:14px 22px;font-weight:900;box-shadow:var(--shadow)}#answerHaelBtn:focus-visible{outline:3px solid #803f69;outline-offset:3px}
     /* ===== Virtual Companion: bubble dialog & menu interaksi Hael ===== */
-    .companion-bubble{position:absolute;z-index:9;transform:translate(-50%,-100%);width:max-content;max-width:min(240px,calc(100% - 24px));padding:10px 15px;border:1px solid #fff;border-radius:18px 18px 18px 4px;background:rgba(255,244,248,.95);color:#914c78;font:italic 13.5px/1.45 Georgia,serif;text-align:center;box-shadow:0 8px 25px rgba(155,88,82,.35);pointer-events:none;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+    .companion-bubble{position:absolute;z-index:12;transform:translate(-50%,-100%);width:max-content;max-width:min(240px,calc(100% - 24px));padding:10px 15px;border:1px solid #fff;border-radius:18px 18px 18px 4px;background:rgba(255,244,248,.95);color:#914c78;font:italic 13.5px/1.45 Georgia,serif;text-align:center;box-shadow:0 8px 25px rgba(155,88,82,.35);pointer-events:none;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
     .companion-bubble:after{content:'';position:absolute;left:24px;bottom:-8px;border-top:10px solid rgba(255,244,248,.95);border-right:10px solid transparent}
     .companion-bubble.show{opacity:1;visibility:visible}
     .companion-menu{position:absolute;z-index:10;width:204px;padding:8px;border-radius:20px;background:rgba(255,250,251,.94);border:1px solid #fff;box-shadow:0 18px 44px rgba(91,38,78,.3);display:flex;flex-direction:column;gap:4px;transform:translate(-50%,-100%) scale(.92);opacity:0;visibility:hidden;transition:opacity .22s ease,transform .22s ease,visibility .22s}
@@ -198,6 +198,28 @@
     .garden-detail-photo figcaption{margin-top:7px;font:italic 13px Georgia,serif;color:#b57b9c}
     .garden-date-pill{display:inline-block;margin-top:8px;padding:4px 14px;border-radius:999px;background:#ffeef5;border:1px solid #f2c9db;color:#a34f7d;font-size:12px;font-weight:800}
     #gardenResetBtn.armed{background:#c14b7d;color:#fff;border-color:#c14b7d}
+    /* ===== Catch My Love: mini game tangkap hati ===== */
+    .catch-panel{position:absolute;inset:0;z-index:11;display:grid;place-items:center;pointer-events:none;padding:16px}
+    .catch-panel[hidden]{display:none}
+    .catch-card{pointer-events:auto;width:min(430px,100%);max-height:100%;overflow-y:auto;background:#fffaf9;border:1px solid #fff;border-radius:30px;padding:30px 26px;text-align:center;box-shadow:0 30px 90px rgba(105,57,88,.4);animation:card-in .55s cubic-bezier(.18,.89,.32,1.25) both}
+    .catch-card h2{font:italic 38px/1.2 Georgia,serif;color:#8e416e;margin:10px 0 6px}
+    .catch-card p{color:#916b80;font-size:15px;line-height:1.6;margin:6px 0}
+    .catch-card .catch-best{font-weight:800;color:#c25b8f}
+    .catch-card .catch-egg{font:italic 14px Georgia,serif;color:#b8862e;background:#fff6e0;border:1px solid #f2d9a0;border-radius:14px;padding:9px 14px}
+    .catch-card .catch-egg[hidden]{display:none}
+    #catchHud{position:absolute;z-index:6;top:max(66px,calc(env(safe-area-inset-top) + 58px));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;padding:8px 10px 8px 18px;border:1px solid #fff;border-radius:999px;background:rgba(255,250,251,.93);box-shadow:0 10px 28px rgba(105,57,88,.28);color:#803f69;font-size:13.5px;font-weight:800;white-space:nowrap;pointer-events:none}
+    #catchHud[hidden]{display:none}
+    #catchHud b{color:#d84f92}
+    #catchExit{pointer-events:auto;width:36px;height:36px;border-radius:50%;border:1px solid #f2c9db;background:#fff0f6;color:#b95189;font-size:15px;font-weight:900;cursor:pointer}
+    #catchCount{position:absolute;z-index:13;inset:0;display:grid;place-items:center;pointer-events:none;font:italic 900 clamp(64px,18vw,110px) Georgia,serif;color:#fff;text-shadow:0 4px 0 #e297bc,0 14px 44px rgba(180,70,120,.55)}
+    #catchCount[hidden]{display:none}
+    #catchCount.pop{animation:heart-pop .45s ease-out both}
+    #sparkles span.score-pop{background:none;box-shadow:none;color:#e57fac;font:900 21px Georgia,serif;text-shadow:0 0 8px rgba(255,160,200,.85);animation:score-rise .95s ease-out forwards}
+    #sparkles span.score-pop.gold{color:#e8a91c;font-size:27px;text-shadow:0 0 10px rgba(255,200,80,.9)}
+    @keyframes score-rise{to{transform:translate(var(--dx),var(--dy)) scale(1.25);opacity:0}}
+    @media (max-width:700px){#catchHud{top:auto;bottom:max(178px,calc(env(safe-area-inset-bottom) + 178px));font-size:12px;gap:10px;padding:7px 8px 7px 14px;max-width:calc(100vw - 24px)}#catchExit{width:44px;height:44px}}
+    @media (orientation:landscape) and (max-height:500px){#catchHud{top:max(54px,calc(env(safe-area-inset-top) + 46px))}.catch-card{padding:18px 20px}.catch-card h2{font-size:28px;margin:4px 0}}
+    @media (prefers-reduced-motion:reduce){.catch-card{animation:none}#catchCount.pop{animation:none}#sparkles span.score-pop{animation-duration:.01s}}
     .garden-story{min-height:74px;text-align:left}
     .garden-hael-msg{margin:6px auto 2px;max-width:420px;padding:11px 16px;border:1px solid #efc5d8;border-radius:18px 18px 18px 4px;background:#fff0f6;text-align:left}
     .garden-hael-msg strong{display:block;font-size:11px;letter-spacing:1px;color:#ac5987;margin-bottom:3px}
@@ -260,7 +282,12 @@
     <button type="button" data-companion="pat">✋ Head Pat</button>
     <button type="button" data-companion="kiss">💋 Forehead Kiss</button>
     <button type="button" data-companion="talk">💬 Talk to Me</button>
+    <button type="button" data-companion="catch">💖 Catch My Love</button>
   </div>
+  <div id="catchHud" hidden><span>♥ Love Collected <b id="catchScore">0</b></span><span>⏱ <b id="catchTime">30</b></span><span>Best <b id="catchBestHud">0</b></span><button id="catchExit" aria-label="Keluar dari mini game">✕</button></div>
+  <div id="catchCount" hidden>3</div>
+  <div id="catchIntro" class="catch-panel" hidden><div class="catch-card"><div class="seal">💖</div><h2>Catch My Love</h2><p>Can you catch all of my love?</p><p class="catch-best" id="catchIntroBest"></p><p class="catch-egg" id="catchIntroEgg" hidden>You don't need to catch my heart, Amaw. It's already yours.</p><div class="modal-actions"><button class="start-btn" id="catchStartBtn">Start Game ♡</button></div></div></div>
+  <div id="catchResults" class="catch-panel" hidden><div class="catch-card"><div class="seal">💖</div><h2>You Caught My Love!</h2><p>♥ Love Collected: <b id="catchFinalScore">0</b></p><p>Best Score: <b id="catchFinalBest">0</b></p><p class="catch-egg" id="catchResultEgg" hidden>You don't need to catch my heart, Amaw. It's already yours.</p><div class="modal-actions"><button class="secondary" id="catchAgainBtn">Play Again ♡</button><button class="start-btn" id="catchBackBtn">Back to Our Universe ♡</button></div></div></div>
   <div id="sunsetOverlay" aria-hidden="true"></div>
   <div id="gardenFlies" aria-hidden="true"></div>
   <div id="gardenGlows" aria-hidden="true"></div>
@@ -318,7 +345,7 @@
   <div id="fallback"><h2>Browser belum mendukung WebGL</h2><p>Game membutuhkan browser yang mendukung WebGL (Chrome, Safari, Firefox atau Edge versi terbaru).</p></div>
 </div>
 <script src="memories.js?v=1"></script>
-<script src="content.js?v=8"></script>
+<script src="content.js?v=9"></script>
 <script>
 (()=>{'use strict';
   const $=id=>document.getElementById(id);
@@ -510,7 +537,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
        renderMesh({buffer,start,count},model);
      }
    }
-     function avatarDraw(t){const petting=t<bunny.petUntil,embrace=hugScene?hugPose(t):blowScene?blowEmbrace(t):companion.action?.kind==='hug'?companion.action.env:companion.action?.kind==='kiss'?companion.action.env*.45:gardenScene?.kind==='secret'?gardenScene.embrace||0:0,blowing=blowScene&&t-blowScene.start>1.35&&t-blowScene.start<2.5,breath=blowScene?blowPose(t):0,walking=sceneWalk(t),bob=hugScene||blowScene?Math.abs(walking)*.035:petting?-.1:avatar.moving&&!reducedMotion.matches?Math.abs(Math.sin(avatar.step))*.055:Math.sin(t*1.65)*.016;const root=m4mul(m4mul(matT(avatar.x,bob+avatar.jump-(companion.sitEnv||0)*.26,avatar.z),matRy(avatar.yaw)),matRz(0));const part=(mesh,x,y,z,sx,sy,sz,c,ry=0,rx=0,rz=0)=>renderMesh(mesh,trs(root,x,y,z,sx,sy,sz,ry,rx,rz),c);
+     function avatarDraw(t){const petting=t<bunny.petUntil,embrace=hugScene?hugPose(t):blowScene?blowEmbrace(t):companion.action?.kind==='hug'?companion.action.env:companion.action?.kind==='kiss'?companion.action.env*.45:gardenScene?.kind==='secret'?gardenScene.embrace||0:catchEnding?catchEnding.embrace||0:0,blowing=blowScene&&t-blowScene.start>1.35&&t-blowScene.start<2.5,breath=blowScene?blowPose(t):0,walking=sceneWalk(t),bob=hugScene||blowScene?Math.abs(walking)*.035:petting?-.1:avatar.moving&&!reducedMotion.matches?Math.abs(Math.sin(avatar.step))*.055:Math.sin(t*1.65)*.016;const root=m4mul(m4mul(matT(avatar.x,bob+avatar.jump-(companion.sitEnv||0)*.26,avatar.z),matRy(avatar.yaw)),matRz(0));const part=(mesh,x,y,z,sx,sy,sz,c,ry=0,rx=0,rz=0)=>renderMesh(mesh,trs(root,x,y,z,sx,sy,sz,ry,rx,rz),c);
      if(characters.amaw){renderMesh(meshes.ball,trs(matT(avatar.x,.035,avatar.z),0,0,0,.65+avatar.jump*.07,.02,.40+avatar.jump*.05),avatar.jump?'#b7ada4':'#a2a08a');const swing=hugScene||blowScene?walking:avatar.jump?-.18:avatar.moving&&!reducedMotion.matches?Math.sin(avatar.step)*.48:0;characterDraw('amaw',root,swing,swing*.6,false,petting,embrace,{lean:-.075*embrace-.32*breath-(companion.action?.kind==='pat'?companion.action.env*.16:0)+(companion.action?.kind==='kiss'?companion.action.env*.10:0),tilt:.12*embrace-(companion.action?.kind==='kiss'?companion.action.env*.06:0),armIKs:companionArmIKs(true,bob+avatar.jump-(companion.sitEnv||0)*.26),armAngles:companionArmAngles(true),legAngles:companionLegAngles(companion.sitEnv||0)});return;}
     // Character shadow.
     const shadow=trs(matT(avatar.x,.035,avatar.z),0,0,0,.65+avatar.jump*.07,.02,.40+avatar.jump*.05);renderMesh(meshes.ball,shadow,avatar.jump?'#b7ada4':'#a2a08a');
@@ -545,7 +572,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
     for(const side of [-1,1]){part(side*.19,1.08,-.17,.13,.41,.13,'#fffaf2',side*(.12+earWiggle));part(side*.19,1.09,-.29,.07,.28,.035,'#f4adc4',side*(.12+earWiggle));part(side*.24,.25,-.25,.16,.14,.21,'#fffaf2');part(side*.13,.69,-.54,.041,still||Math.sin(t*2.7)>-.96?.053:.008,.025,'#503d4a');part(side*.24,.55,-.50,.085,.045,.025,'#ffd2d8');}
     part(0,.58,-.57,.066,.045,.04,'#df89a4');
   }
-  function haelDraw(t){const scripted=!!(hugScene||blowScene),embrace=hugScene?hugPose(t):blowScene?blowEmbrace(t):companion.action?.kind==='hug'?companion.action.env:companion.action?.kind==='kiss'?companion.action.env*.45:gardenScene?.kind==='secret'?gardenScene.embrace||0:0,yaw=scripted?(hugScene?Math.PI/2:2.3+(Math.PI/2-2.3)*embrace):companion.yaw,hz=scripted?(blowScene?-103.65+2.45*blowApproach(t):-102.5):companion.z,hx=scripted?(blowScene?1.3-.48*blowApproach(t):1.0):companion.x,rootY=scripted?0:companion.rootY,root=m4mul(m4mul(matT(hx,rootY,hz),matRy(yaw)),matS(characters.hael?1.02:1.15,characters.hael?1.06:1.28,characters.hael?1.02:1.15)),part=(mesh,x,y,z,sx,sy,sz,color,rz=0)=>renderMesh(mesh,trs(root,x,y,z,sx,sy,sz,0,0,rz),color);
+  function haelDraw(t){const scripted=!!(hugScene||blowScene),embrace=hugScene?hugPose(t):blowScene?blowEmbrace(t):companion.action?.kind==='hug'?companion.action.env:companion.action?.kind==='kiss'?companion.action.env*.45:gardenScene?.kind==='secret'?gardenScene.embrace||0:catchEnding?catchEnding.embrace||0:0,yaw=scripted?(hugScene?Math.PI/2:2.3+(Math.PI/2-2.3)*embrace):companion.yaw,hz=scripted?(blowScene?-103.65+2.45*blowApproach(t):-102.5):companion.z,hx=scripted?(blowScene?1.3-.48*blowApproach(t):1.0):companion.x,rootY=scripted?0:companion.rootY,root=m4mul(m4mul(matT(hx,rootY,hz),matRy(yaw)),matS(characters.hael?1.02:1.15,characters.hael?1.06:1.28,characters.hael?1.02:1.15)),part=(mesh,x,y,z,sx,sy,sz,color,rz=0)=>renderMesh(mesh,trs(root,x,y,z,sx,sy,sz,0,0,rz),color);
      if(characters.hael){const swing=scripted?0:Math.sin(companion.step)*.48*Math.min(1,companion.speed/5.7);characterDraw('hael',root,swing,swing*.6,false,false,embrace,{lean:-.085*embrace-(companion.action?.kind==='pat'?companion.action.env*.06:0)-(companion.action?.kind==='kiss'?companion.action.env*.36:0),tilt:.10*embrace+(companion.action?.kind==='kiss'?companion.action.env*.10:0),armIKs:companionArmIKs(false,rootY),armAngles:companionArmAngles(false),legAngles:companionLegAngles(companion.sitEnv||0)});return;}
     for(const side of [-1,1]){const pSwing=scripted?0:Math.sin(companion.step)*.48,leg=trs(root,side*.22,.94,0,1,1,1,0,side*pSwing+(companion.sitEnv||0)*1.35);renderMesh(meshes.cylinder,trs(leg,0,-.39,0,.14,.78,.16),'#b8a4a8');renderMesh(meshes.ball,trs(leg,0,-.79,-.14,.25,.14,.34),'#fffaf6');if(!hugScene&&!blowScene){part(meshes.cylinder,side*.62,1.55,0,.19,.72,.19,'#f1e4d8',side*.16);part(meshes.ball,side*.72,1.17,-.06,.13,.13,.13,'#e8bda9');}part(meshes.ball,side*.63,1.54,-.19,.105,.105,.06,'#fff8ee');part(meshes.ball,side*.63,1.54,-.24,.046,.047,.03,'#b7938f');}
     part(meshes.ball,0,1.53,0,.55,.61,.38,'#f1e4d8');part(meshes.ball,0,1.55,-.34,.17,.42,.055,'#ffffff');part(meshes.ball,-.20,1.55,-.35,.09,.42,.06,'#9e786d',-.25);part(meshes.ball,.20,1.55,-.35,.09,.42,.06,'#9e786d',.25);
@@ -611,7 +638,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
     function envInOut(x,inDur,outStart,total){return ease(0,inDur,x)*(1-ease(outStart,total,x));}
     function finishCompanionAction(){const a=companion.action;companion.action=null;companion.patEnv=0;companion.kissEnv=0;companion.patHand=null;companion.sitEnv=0;if(a?.kind==='kiss')$('app').classList.remove('kissing');}
     function startCompanionAction(kind){
-      if(companion.action||hugScene||blowScene||gardenScene||state.modal||state.ended||state.photo||!state.started||companion.mode==='bridge')return;
+      if(companion.action||hugScene||blowScene||gardenScene||catchGame||catchEnding||state.modal||state.ended||state.photo||!state.started||companion.mode==='bridge')return;
       closeCompanionMenu();
       keys.clear();joystick=[0,0];knob.style.transform='translate(0,0)';runHeld=false;avatar.moving=false;
       let dirx=companion.x-avatar.x,dirz=companion.z-avatar.z;const dl=Math.hypot(dirx,dirz);
@@ -623,7 +650,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
       beep(659,.15,0,'sine',.03);
     }
     function toggleHoldHands(){
-      if(companion.action||hugScene||blowScene||gardenScene||state.modal||state.ended||state.photo||!state.started){closeCompanionMenu();return;}
+      if(companion.action||hugScene||blowScene||gardenScene||catchGame||catchEnding||state.modal||state.ended||state.photo||!state.started){closeCompanionMenu();return;}
       closeCompanionMenu();
       if(companion.holding){companion.holding=false;beep(520,.14,0,'sine',.03);return;}
       if(companion.mode==='bridge')return;
@@ -684,7 +711,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
       }
     }
     function updateCompanionDialogue(dt,now){
-      const playing=state.started&&!state.modal&&!state.ended&&!state.photo&&!hugScene&&!blowScene&&!gardenScene;
+      const playing=state.started&&!state.modal&&!state.ended&&!state.photo&&!hugScene&&!blowScene&&!gardenScene&&!catchGame&&!catchEnding&&$('catchResults').hidden;
       if(!playing){companion.idleT=companion.walkT=companion.closeT=0;return;}
       const distA=Math.hypot(companion.x-avatar.x,companion.z-avatar.z);
       if(avatar.moving){companion.idleT=0;companion.walkT+=dt;}else{companion.walkT=0;companion.idleT+=dt;}
@@ -697,7 +724,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
       if(list){const line=pickLine(list);if(line){showCompanionLine(line);companion.lastLineAt=now;companion.idleT=companion.walkT=companion.closeT=0;}}
     }
     function updateCompanion(dt,now){
-      if(hugScene||blowScene||gardenScene?.kind==='secret'){companion.speed=0;companion.velX=companion.velZ=0;return;}
+      if(hugScene||blowScene||gardenScene?.kind==='secret'||catchEnding){companion.speed=0;companion.velX=companion.velZ=0;return;}
       const prevX=companion.x,prevZ=companion.z;
       if(companion.action)updateCompanionAction(dt,now);
       else{
@@ -731,7 +758,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
       if(companionMenuOpen&&Math.hypot(companion.x-avatar.x,companion.z-avatar.z)>4)closeCompanionMenu();
     }
     function openCompanionMenu(){
-      if(companion.action||hugScene||blowScene||gardenScene||state.modal||state.ended||state.photo||!state.started||companion.mode==='bridge')return;
+      if(companion.action||hugScene||blowScene||gardenScene||catchGame||catchEnding||state.modal||state.ended||state.photo||!state.started||companion.mode==='bridge')return;
       companionMenuOpen=true;
       const m=$('companionMenu');m.hidden=false;
       $('companionHoldBtn').textContent=companion.holding?'✋ Lepaskan Genggaman':'✋ Hold My Hand';
@@ -745,6 +772,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
         const kind=btn.dataset.companion;
         if(kind==='hold')toggleHoldHands();
         else if(kind==='talk'){closeCompanionMenu();showCompanionLine(pickLine(cfg.companionDialogues?.talk)||'Aku di sini, sayang.',3400);companion.lastLineAt=performance.now()/1000;beep(660,.12,0,'sine',.03);}
+        else if(kind==='catch'){closeCompanionMenu();startCatchGame();}
         else{closeCompanionMenu();startCompanionAction(kind);}
       });
     });
@@ -863,7 +891,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
     }
     function disarmGardenReset(){const b=$('gardenResetBtn');if(b)b.textContent='Reset progress taman';if(b)b.classList.remove('armed');clearTimeout(gardenResetTimer);}
     function openGardenBook(){
-      if(!state.started||state.modal||gardenScene)return;
+      if(!state.started||state.modal||gardenScene||catchGame||catchEnding)return;
       disarmGardenReset();buildGardenGrid();
       openDialog('gardenBook','closeGardenBookBtn');
     }
@@ -941,7 +969,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
       if(gardenScene)updateGardenScene(dt,now);
       if(companion.finaleDone&&!gardenState.greeted&&state.started&&!state.modal&&Math.hypot(avatar.x,avatar.z+112)<7){gardenState.greeted=true;saveGarden();showCompanionLine('Aku punya tempat spesial buat kamu. Di sini, semua kenangan kita tumbuh menjadi bunga. Ayo, aku tunjukin.',6500);companion.lastLineAt=now;}
       if(companion.finaleDone&&!gardenState.entered&&!gardenScene&&state.started&&avatar.z<-112.5)startGardenIntro(now);
-      if(inZone&&state.started&&!state.modal&&!gardenScene&&!companion.action){
+      if(inZone&&state.started&&!state.modal&&!gardenScene&&!catchGame&&!catchEnding&&!companion.action){
         const remain=gardenFlowers.filter(f=>!f.found);
         if(remain.length&&now-gardenLastDiscoverAt>45&&now-gardenHintAt>20&&now>=companion.bubbleUntil){
           let best=null,bd=1e9;for(const f of remain){const d=Math.hypot(avatar.x-f.x,avatar.z-f.z);if(d<bd){bd=d;best=f;}}
@@ -990,6 +1018,173 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
     $('closeGardenMemoryBtn').addEventListener('click',closeGardenMemory);
     $('gardenNextBtn').addEventListener('click',gardenNextMemory);
     $('gardenResetBtn').addEventListener('click',resetGardenProgress);
+  // ===== Catch My Love: mini game tangkap hati =====
+    const catchSave={best:0,eggSeen:false};
+    try{const cs=JSON.parse(localStorage.getItem('amaw-little-universe-catch-v1')||'{}');if(Number.isFinite(cs.best)&&cs.best>0)catchSave.best=Math.floor(cs.best);catchSave.eggSeen=!!cs.eggSeen;}catch(e){}
+    function saveCatch(){try{localStorage.setItem('amaw-little-universe-catch-v1',JSON.stringify(catchSave));}catch(e){}}
+    let catchGame=null,catchEnding=null,catchCountTimer=null;
+    const catchBouquetMesh=buildGardenMesh(g=>{
+      g.cyl(0,.18,0,.035,.05,.5,'#8fbc84',6);
+      g.ball(-.16,.54,0,.17,.17,.17,'#f8a6c7',5,7);g.ball(.16,.54,.05,.17,.17,.17,'#fff0f6',5,7);g.ball(0,.68,-.1,.18,.18,.18,'#c9b8ec',5,7);g.ball(.02,.6,.14,.15,.15,.15,'#ffd8e6',5,7);
+      g.ball(0,.34,.1,.2,.12,.06,'#e869a9',5,7);
+      g.heart(0,.8,.14,.2,'#e869a9');
+    });
+    function startCatchGame(){
+      if(catchGame||catchEnding||companion.action||gardenScene||hugScene||blowScene||state.modal||state.ended||state.photo||!state.started)return;
+      if(!companion.finaleDone){showCompanionLine('Nanti kita main ini setelah kejutan ulang tahunnya selesai dulu, ya sayang ♡',4200);companion.lastLineAt=performance.now()/1000;beep(660,.12,0,'sine',.03);return;}
+      companion.holding=false;
+      showCompanionLine(cfg.catchIntroLine||'Katanya kamu sayang banget sama aku. Coba tangkap semua hati dari aku, bisa nggak?',6200);
+      companion.lastLineAt=performance.now()/1000;
+      $('catchIntroBest').textContent=catchSave.best>0?('Best Score: '+catchSave.best+' ♥'):'';
+      $('catchIntroEgg').hidden=!catchSave.eggSeen;
+      $('catchIntro').hidden=false;
+      beep(659,.15,0,'sine',.035);
+    }
+    function beginCatchRun(){
+      $('catchIntro').hidden=true;$('catchResults').hidden=true;
+      catchGame={phase:'countdown',time:0,countShow:4,score:0,hearts:[],spawnIn:.5,nextGolden:6,lineAt:0,goldenRun:false};
+      $('catchHud').hidden=false;$('catchScore').textContent='0';$('catchTime').textContent='30';$('catchBestHud').textContent=catchSave.best;
+      const c=$('catchCount');c.hidden=false;c.textContent='3';c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');
+      beep(440,.16,0,'sine',.05);
+    }
+    function cleanupCatchGame(){
+      if(catchGame)for(const h of catchGame.hearts)if(h.el)h.el.remove();
+      catchGame=null;catchEnding=null;
+      clearTimeout(catchCountTimer);catchCountTimer=null;
+      $('catchHud').hidden=true;$('catchCount').hidden=true;$('catchIntro').hidden=true;$('catchResults').hidden=true;
+      syncMusic();
+    }
+    function exitCatchGame(){
+      if(!catchGame&&!catchEnding)return;
+      const wasPlaying=!!catchGame;
+      cleanupCatchGame();
+      if(wasPlaying){showCompanionLine('Besok lagi ya, sayang. Cintaku nggak akan ke mana ♡',3400);companion.lastLineAt=performance.now()/1000;}
+    }
+    function spawnCatchHeart(golden){
+      const g=catchGame;if(!g)return;
+      const minZ=companion.finaleDone?-148:-112.5;
+      const x=Math.max(-36,Math.min(36,avatar.x+(Math.random()-.5)*16));
+      const z=Math.max(minZ+2,Math.min(21,avatar.z+(Math.random()*.75-.55)*12));
+      let el=null;
+      if(golden){el=document.createElement('div');el.className='garden-glow secret';$('gardenGlows').append(el);}
+      const colors=['#f48db9','#ed5a9d','#c9a8ec','#f7a8c4'];
+      g.hearts.push({x,z,y:7.5+Math.random()*1.5,vy:(2+g.time*.05)*(golden?.82:1)*(.9+Math.random()*.25),spin:Math.random()*6.28,spinSpd:1.2+Math.random()*1.6,phase:Math.random()*6.28,golden:!!golden,el,screen:null,tint:golden?'#f7c948':colors[Math.floor(Math.random()*colors.length)]});
+    }
+    function catchCatchHeart(h){
+      const g=catchGame;if(!g)return;
+      g.score+=h.golden?5:1;
+      $('catchScore').textContent=g.score;
+      if(h.el)h.el.remove();
+      gardenSparkleHearts(h.screen);
+      if(h.screen){const s=document.createElement('span');s.className='score-pop'+(h.golden?' gold':'');s.textContent=h.golden?'+5':'+1';s.style.left=h.screen[0]+'px';s.style.top=h.screen[1]+'px';s.style.setProperty('--dx',(Math.random()*24-12)+'px');s.style.setProperty('--dy','-52px');$('sparkles').append(s);setTimeout(()=>s.remove(),950);}
+      if(h.golden){
+        playChime();
+        if(!g.goldenRun){g.goldenRun=true;if(!catchSave.eggSeen){catchSave.eggSeen=true;saveCatch();}
+          showCompanionLine(cfg.catchEggLine||"You don't need to catch my heart, Amaw. It's already yours.",5400);companion.lastLineAt=performance.now()/1000;}
+      }else beep(720+Math.min(24,g.score)*16,.1,0,'sine',.04);
+    }
+    function startCatchEnding(now){
+      const g=catchGame;if(!g)return;
+      for(const h of g.hearts)if(h.el)h.el.remove();
+      const right=[Math.cos(avatar.yaw),-Math.sin(avatar.yaw)],fwd=[-Math.sin(avatar.yaw),-Math.cos(avatar.yaw)];
+      catchEnding={start:now,fromX:companion.x,fromZ:companion.z,hx:avatar.x+fwd[0]*.95,hz:avatar.z+fwd[1]*.95,sideX:avatar.x-right[0]*.62,sideZ:avatar.z-right[1]*.62,camA0:avatar.yaw+Math.PI,embrace:0,msg:false,fanfare:false,score:g.score};
+      catchGame=null;
+      $('catchHud').hidden=true;
+      keys.clear();joystick=[0,0];knob.style.transform='translate(0,0)';runHeld=false;avatar.moving=false;
+      launchConfetti();
+      syncMusic();
+    }
+    function updateCatchEnding(dt,now){
+      const a=catchEnding,e=now-a.start;
+      if(e<2.2){
+        const p=ease(0,1,Math.min(1,e/2.2));
+        companion.x=a.fromX+(a.hx-a.fromX)*p;companion.z=a.fromZ+(a.hz-a.fromZ)*p;
+        companion.speed=p>0&&p<1?4.2:0;
+        if(companion.speed>.3){companion.step+=dt*11;companion.yaw=turnToward(companion.yaw,yawTo(companion.x,companion.z,a.hx,a.hz),dt,6);}
+        companion.rootY=companion.speed>.3&&!reducedMotion.matches?Math.abs(Math.sin(companion.step))*.05:Math.sin(now*1.4)*.015;
+      }else{
+        companion.speed=0;companion.rootY=Math.sin(now*1.4)*.015;
+        companion.yaw=turnToward(companion.yaw,yawTo(companion.x,companion.z,avatar.x,avatar.z),dt,4);
+        avatar.yaw=turnToward(avatar.yaw,yawTo(avatar.x,avatar.z,companion.x,companion.z),dt,2.5);
+        if(e>=5.2){const p2=ease(0,1,Math.min(1,(e-5.2)/1));companion.x=a.hx+(a.sideX-a.hx)*p2;companion.z=a.hz+(a.sideZ-a.hz)*p2;}
+      }
+      if(!a.msg&&e>=2.3){a.msg=true;showCompanionLine(cfg.catchEndingLine||'Kamu mungkin cuma bisa menangkap beberapa hati tadi. Tapi rasa sayang aku ke kamu nggak bisa dihitung, karena nggak ada habisnya.',5800);companion.lastLineAt=now;}
+      if(e>=3&&e<5.4)a.embrace=ease(3,4,e)*(1-ease(4.6,5.4,e));else a.embrace=0;
+      if(!a.fanfare&&e>=3){a.fanfare=true;playFanFare();launchConfetti();}
+      if(e>=6.4){
+        catchEnding=null;
+        hideCompanionBubble();companion.bubbleUntil=0;companion.lastLineAt=now;
+        if(a.score>catchSave.best){catchSave.best=a.score;saveCatch();}
+        $('catchFinalScore').textContent=a.score;
+        $('catchFinalBest').textContent=catchSave.best;
+        $('catchResultEgg').hidden=!catchSave.eggSeen;
+        $('catchResults').hidden=false;
+        syncMusic();
+      }
+    }
+    function updateCatchLove(dt,now){
+      if(catchEnding){updateCatchEnding(dt,now);return;}
+      const g=catchGame;if(!g)return;
+      if(g.phase==='countdown'){
+        g.time+=dt;
+        const n=Math.ceil(3-g.time);
+        if(n!==g.countShow&&n>=1){g.countShow=n;const c=$('catchCount');c.textContent=String(n);c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');beep(440,.16,0,'sine',.05);}
+        if(g.time>=3){g.phase='playing';g.time=0;g.spawnIn=.35;const c=$('catchCount');c.textContent='Go! ♡';c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');beep(880,.3,0,'sine',.06);catchCountTimer=setTimeout(()=>{$('catchCount').hidden=true;},650);}
+        return;
+      }
+      if(state.modal||state.photo)return;
+      g.time+=dt;
+      const remain=Math.max(0,Math.ceil(30-g.time));
+      const timeEl=$('catchTime');if(timeEl.textContent!==String(remain))timeEl.textContent=remain;
+      if(g.time>=30){startCatchEnding(now);return;}
+      if(now>=companion.bubbleUntil&&now-g.lineAt>6.5){const line=pickLine(cfg.catchEncouragements);if(line){showCompanionLine(line,3400);companion.lastLineAt=now;g.lineAt=now;}}
+      g.spawnIn-=dt;
+      if(g.spawnIn<=0){spawnCatchHeart(false);g.spawnIn=Math.max(.38,.55-g.time*.005);}
+      if(g.time>=g.nextGolden){spawnCatchHeart(true);g.nextGolden=g.time+8+Math.random()*4;}
+      const minZ=companion.finaleDone?-148:-112.5;
+      for(let i=g.hearts.length-1;i>=0;i--){
+        const h=g.hearts[i];
+        h.y-=h.vy*dt;h.spin+=dt*h.spinSpd;
+        if(!reducedMotion.matches)h.x+=Math.sin(now*2+h.phase)*dt*.35;
+        h.x=Math.max(-36,Math.min(36,h.x));h.z=Math.max(minZ+2,Math.min(21,h.z));
+        const dx=avatar.x-h.x,dz=avatar.z-h.z;
+        if(h.y>avatar.jump+.3&&h.y<avatar.jump+3.4&&dx*dx+dz*dz<1.32){catchCatchHeart(h);g.hearts.splice(i,1);continue;}
+        if(h.y<=.05){if(h.el)h.el.remove();g.hearts.splice(i,1);}
+      }
+    }
+    function drawCatchHearts(t){
+      const g=catchGame;if(!g||g.phase!=='playing')return;
+      for(const h of g.hearts){
+        if(h.golden){
+          renderMesh(floatHeart,m4mul(m4mul(matT(h.x,h.y,h.z),matRy(h.spin)),matS(1.05,1.05,1.05)),'#ffdf8a');
+          renderMesh(floatHeart,m4mul(m4mul(matT(h.x,h.y,h.z),matRy(h.spin)),matS(.8,.8,.8)),'#f7c948');
+        }else{
+          const sc=.55;
+          renderMesh(floatHeart,m4mul(m4mul(matT(h.x,h.y,h.z),matRy(h.spin)),matS(sc,sc,sc)),h.tint);
+        }
+      }
+    }
+    function drawCatchEndingHearts(t){
+      if(reducedMotion.matches||!catchEnding)return;
+      const e=t-catchEnding.start,mx=(avatar.x+companion.x)/2,mz=(avatar.z+companion.z)/2;
+      for(let i=0;i<9;i++){const phase=e*.3+i/9,y=.8+(phase%1)*3.4,x=mx+Math.sin(i*2.4+phase*5)*1.9,z=mz+Math.cos(i*1.7+phase*4)*1.2;renderMesh(floatHeart,m4mul(matT(x,y,z),matS(.15,.15,.15)),i%3?'#ee8db8':'#f7c948');}
+    }
+    function drawBouquet(t){
+      if(!catchEnding)return;
+      const e=t-catchEnding.start;let px,py,pz,yaw;
+      if(e<3){
+        const fwd=[-Math.sin(companion.yaw),-Math.cos(companion.yaw)];
+        px=companion.x+fwd[0]*.5;pz=companion.z+fwd[1]*.5;py=1.32;yaw=companion.yaw;
+      }else{
+        const fwd=[-Math.sin(avatar.yaw),-Math.cos(avatar.yaw)],right=[Math.cos(avatar.yaw),-Math.sin(avatar.yaw)];
+        px=avatar.x+fwd[0]*.45-right[0]*.4;pz=avatar.z+fwd[1]*.45-right[1]*.4;py=1.26;yaw=avatar.yaw;
+      }
+      renderMesh(catchBouquetMesh,m4mul(m4mul(matT(px,py,pz),matRy(yaw)),matRx(-.45)));
+    }
+    $('catchStartBtn').addEventListener('click',beginCatchRun);
+    $('catchExit').addEventListener('pointerdown',e=>{e.preventDefault();exitCatchGame();});
+    $('catchAgainBtn').addEventListener('click',beginCatchRun);
+    $('catchBackBtn').addEventListener('click',()=>cleanupCatchGame());
   let hugScene=null;
   function hugPose(t){if(!hugScene)return 0;const e=t-hugScene.start;return ease(.55,1.55,e)*(1-ease(4.0,4.8,e));}
   function sceneWalk(t){if(reducedMotion.matches)return 0;const e=t-(hugScene||blowScene)?.start;if(!Number.isFinite(e))return 0;const envelope=hugScene?1-ease(.8,1.35,e):e<1.2?1-ease(.8,1.2,e):blowScene.answered?ease(5.5,5.75,e)*(1-ease(6.5,7.0,e)):0;return Math.sin(e*11)*.38*envelope;}
@@ -1009,12 +1204,12 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
   const floatHeart=basic('heart',1,'#ffffff');
   const heartGlows=cfg.heartPositions.map(()=>{const el=document.createElement('div');el.className='heart-glow';el.hidden=true;$('heartGlows').append(el);return el;});let heartScreens=[],haelScreen=null,bunnyScreen=null;
   const keys=new Set();let runHeld=false,joystick=[0,0],joyPointer=null,cameraPointer=null,camYaw=0,camDist=10.5;
-    function movingAllowed(){return state.started&&!state.modal&&!state.ended&&!state.photo&&!state.hug&&!state.blow&&!gardenScene;}
+    function movingAllowed(){return state.started&&!state.modal&&!state.ended&&!state.photo&&!state.hug&&!state.blow&&!gardenScene&&!catchEnding;}
     function jump(){if(!movingAllowed()||avatar.jump||avatar.jumpVelocity||performance.now()/1000<bunny.petUntil||(companion.action&&companion.action.kind!=='holdOn'))return;avatar.jumpVelocity=7.8;duckMusic();beep(440,.14,0,'triangle',.06);}
     function crossedHurdle(from,to,height,x,zPos){if(height>=.8)return null;for(const hz of hurdles){if(!(from>=hz+.55&&to<hz+.55||from<=hz-.55&&to>hz-.55))continue;const a=pathEdge(hz,-4.35),b=pathEdge(hz,4.35),ux=(b[0]-a[0])/8.7,uz=(b[1]-a[1])/8.7,lateral=(x-a[0])*ux+(zPos-a[1])*uz-4.35;if(Math.abs(lateral)<4.7)return hz;}return null;}
-     window.addEventListener('keydown',e=>{const k=e.key.toLowerCase(),dialog=state.ended?$('end'):state.modal?(!$('gardenMemory').classList.contains('off')?$('gardenMemory'):!$('gardenBook').classList.contains('off')?$('gardenBook'):$('book').classList.contains('off')?$('modal'):$('book')):null;if(state.hug||state.blow||gardenScene){if(k==='escape'||k===' ')e.preventDefault();return;}if(k==='escape'&&companionMenuOpen){closeCompanionMenu();return;}if(dialog&&k==='tab'){const buttons=[...dialog.querySelectorAll('button:not(:disabled)')],first=buttons[0],last=buttons.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}return;}if(k==='escape'&&state.photo){closePhoto();return;}if(k==='escape'&&dialog){if(state.ended)closeEnd();else if(dialog.id==='gardenMemory')closeGardenMemory();else if(dialog.id==='gardenBook')closeGardenBook();else if(dialog.id==='book')closeBook();else closeModal();return;}if(!movingAllowed())return;if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright','shift','e',' '].includes(k))e.preventDefault();keys.add(k);if(k===' '&&!e.repeat)jump();if(k==='e'&&!e.repeat)interact();});
+     window.addEventListener('keydown',e=>{const k=e.key.toLowerCase(),dialog=state.ended?$('end'):state.modal?(!$('gardenMemory').classList.contains('off')?$('gardenMemory'):!$('gardenBook').classList.contains('off')?$('gardenBook'):$('book').classList.contains('off')?$('modal'):$('book')):null;if(state.hug||state.blow||gardenScene||catchEnding){if(k==='escape'||k===' ')e.preventDefault();return;}if(k==='escape'&&companionMenuOpen){closeCompanionMenu();return;}if(dialog&&k==='tab'){const buttons=[...dialog.querySelectorAll('button:not(:disabled)')],first=buttons[0],last=buttons.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}return;}if(k==='escape'&&state.photo){closePhoto();return;}if(k==='escape'&&dialog){if(state.ended)closeEnd();else if(dialog.id==='gardenMemory')closeGardenMemory();else if(dialog.id==='gardenBook')closeGardenBook();else if(dialog.id==='book')closeBook();else closeModal();return;}if(!movingAllowed())return;if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright','shift','e',' '].includes(k))e.preventDefault();keys.add(k);if(k===' '&&!e.repeat)jump();if(k==='e'&&!e.repeat)interact();});
   window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',()=>{keys.clear();joystick=[0,0];runHeld=false;});
-    let lastDrag=0,tapStart=null;canvas.addEventListener('pointerdown',e=>{if(state.hug||state.blow||gardenScene||e.pointerType==='mouse'&&e.button!==0)return;closeCompanionMenu();cameraPointer=e.pointerId;lastDrag=e.clientX;tapStart=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});canvas.addEventListener('pointermove',e=>{if(e.pointerId!==cameraPointer||state.hug||state.blow||gardenScene)return;camYaw+=(e.clientX-lastDrag)*.005;lastDrag=e.clientX;});canvas.addEventListener('pointerup',e=>{if(cameraPointer!==e.pointerId)return;cameraPointer=null;const start=tapStart;tapStart=null;if(!start||Math.hypot(e.clientX-start[0],e.clientY-start[1])>12||!movingAllowed())return;const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;for(const [i,p] of heartScreens.entries()){if(p&&Math.hypot(x-p[0],y-p[1])<42&&Math.hypot(avatar.x-cfg.heartPositions[i][0],avatar.z-cfg.heartPositions[i][1])<4){interact({type:'heart',index:i});break;}}for(let gi=0;gi<gardenFlowers.length;gi++){const gf=gardenFlowers[gi];if(!gf.found&&gf.screen&&Math.hypot(x-gf.screen[0],y-gf.screen[1])<44&&Math.hypot(avatar.x-gf.x,avatar.z-gf.z)<3.4){interact({type:'gardenFlower',index:gi,fresh:true});break;}}if(secretScreen&&Math.hypot(x-secretScreen[0],y-secretScreen[1])<48&&Math.hypot(avatar.x-GARDEN_SECRET.x,avatar.z-GARDEN_SECRET.z)<3.4)interact({type:'secretFlower'});if(haelScreen&&Math.hypot(x-haelScreen[0],y-haelScreen[1])<56&&Math.hypot(avatar.x-companion.x,avatar.z-companion.z)<3.2&&!companion.action)openCompanionMenu();else if(!companionMenuOpen&&bunnyScreen&&Math.hypot(x-bunnyScreen[0],y-bunnyScreen[1])<48&&Math.hypot(avatar.x-bunny.x,avatar.z-bunny.z)<2.5)interact({type:'bunny'});});canvas.addEventListener('pointercancel',()=>{cameraPointer=null;tapStart=null});canvas.addEventListener('wheel',e=>{if(!state.hug&&!state.blow&&!gardenScene)camDist=Math.max(6,Math.min(17,camDist+Math.sign(e.deltaY)*.5));},{passive:true});
+    let lastDrag=0,tapStart=null;canvas.addEventListener('pointerdown',e=>{if(state.hug||state.blow||gardenScene||catchEnding||e.pointerType==='mouse'&&e.button!==0)return;closeCompanionMenu();cameraPointer=e.pointerId;lastDrag=e.clientX;tapStart=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});canvas.addEventListener('pointermove',e=>{if(e.pointerId!==cameraPointer||state.hug||state.blow||gardenScene||catchEnding)return;camYaw+=(e.clientX-lastDrag)*.005;lastDrag=e.clientX;});canvas.addEventListener('pointerup',e=>{if(cameraPointer!==e.pointerId)return;cameraPointer=null;const start=tapStart;tapStart=null;if(!start||Math.hypot(e.clientX-start[0],e.clientY-start[1])>12||!movingAllowed())return;const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;if(catchGame)return;for(const [i,p] of heartScreens.entries()){if(p&&Math.hypot(x-p[0],y-p[1])<42&&Math.hypot(avatar.x-cfg.heartPositions[i][0],avatar.z-cfg.heartPositions[i][1])<4){interact({type:'heart',index:i});break;}}for(let gi=0;gi<gardenFlowers.length;gi++){const gf=gardenFlowers[gi];if(!gf.found&&gf.screen&&Math.hypot(x-gf.screen[0],y-gf.screen[1])<44&&Math.hypot(avatar.x-gf.x,avatar.z-gf.z)<3.4){interact({type:'gardenFlower',index:gi,fresh:true});break;}}if(secretScreen&&Math.hypot(x-secretScreen[0],y-secretScreen[1])<48&&Math.hypot(avatar.x-GARDEN_SECRET.x,avatar.z-GARDEN_SECRET.z)<3.4)interact({type:'secretFlower'});if(haelScreen&&Math.hypot(x-haelScreen[0],y-haelScreen[1])<56&&Math.hypot(avatar.x-companion.x,avatar.z-companion.z)<3.2&&!companion.action)openCompanionMenu();else if(!companionMenuOpen&&bunnyScreen&&Math.hypot(x-bunnyScreen[0],y-bunnyScreen[1])<48&&Math.hypot(avatar.x-bunny.x,avatar.z-bunny.z)<2.5)interact({type:'bunny'});});canvas.addEventListener('pointercancel',()=>{cameraPointer=null;tapStart=null});canvas.addEventListener('wheel',e=>{if(!state.hug&&!state.blow&&!gardenScene&&!catchEnding)camDist=Math.max(6,Math.min(17,camDist+Math.sign(e.deltaY)*.5));},{passive:true});
   const joystickEl=$('joystick'),knob=$('knob');function joyMove(e){const r=joystickEl.getBoundingClientRect(),x=e.clientX-(r.left+r.width/2),y=e.clientY-(r.top+r.height/2),d=Math.max(1,Math.hypot(x,y)),k=Math.min(d,40)/d;joystick=[x*k/40,y*k/40];knob.style.transform=`translate(${x*k}px,${y*k}px)`;}
   joystickEl.addEventListener('pointerdown',e=>{e.preventDefault();joyPointer=e.pointerId;joystickEl.setPointerCapture(e.pointerId);joyMove(e)});joystickEl.addEventListener('pointermove',e=>{if(e.pointerId===joyPointer)joyMove(e)});function joyEnd(e){if(e.pointerId===joyPointer){joyPointer=null;joystick=[0,0];knob.style.transform='translate(0,0)'}}joystickEl.addEventListener('pointerup',joyEnd);joystickEl.addEventListener('pointercancel',joyEnd);joystickEl.addEventListener('lostpointercapture',joyEnd);
    $('runBtn').addEventListener('pointerdown',e=>{e.preventDefault();runHeld=true;$('runBtn').setPointerCapture(e.pointerId)});['pointerup','pointercancel','lostpointercapture'].forEach(n=>$('runBtn').addEventListener(n,()=>runHeld=false));const jumpBtn=$('jumpBtn');jumpBtn.addEventListener('pointerdown',e=>{e.preventDefault();try{jumpBtn.setPointerCapture(e.pointerId);}catch(_){}jump();});jumpBtn.addEventListener('click',e=>e.preventDefault());const actBtn=$('actBtn');actBtn.addEventListener('pointerdown',e=>{e.preventDefault();try{actBtn.setPointerCapture(e.pointerId);}catch(_){}interact();});actBtn.addEventListener('click',e=>e.preventDefault());$('interact').addEventListener('click',()=>interact());
@@ -1023,7 +1218,7 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
   updateQuest();
      let fountainMessage=0,bunnyMessage=0,returnFocus=null,finalePending=false;
     function nearest(){let d=Infinity,best=null;cfg.heartPositions.forEach(([x,z],i)=>{if(state.collected.includes(i))return;let dis=Math.hypot(avatar.x-x,avatar.z-z);if(dis<d){d=dis;best={type:'heart',index:i,d:dis}}});const fd=Math.hypot(avatar.x-cfg.finalPosition[0],avatar.z-cfg.finalPosition[1]);if(fd<d){d=fd;best={type:'final',d:fd}}const fountainDistance=Math.hypot(avatar.x-12.4,avatar.z+73);if(fountainDistance<5.5&&fountainDistance<d)return{type:'fountain',d:fountainDistance};if(best&&best.d<3.1)return best;if(gardenSecretAvailable()){const sd=Math.hypot(avatar.x-GARDEN_SECRET.x,avatar.z-GARDEN_SECRET.z);if(sd<2.4)return{type:'secretFlower',d:sd};}for(let gi=0;gi<gardenFlowers.length;gi++){const gf=gardenFlowers[gi],gd=Math.hypot(avatar.x-gf.x,avatar.z-gf.z);if(gd<2.4)return{type:'gardenFlower',index:gi,fresh:!gf.found,d:gd};}const benchDistance=Math.hypot(avatar.x-GARDEN_BENCH.x,avatar.z-(GARDEN_BENCH.z+.4));if(benchDistance<2.3)return{type:'bench',d:benchDistance};const haelDistance=Math.hypot(avatar.x-companion.x,avatar.z-companion.z);if(haelDistance<2.6)return{type:'hael',d:haelDistance};return Math.hypot(avatar.x-bunny.x,avatar.z-bunny.z)<2.5?{type:'bunny'}:null;}
-     function updateNearby(){state.near=nearest();const el=$('nearby');el.classList.toggle('surprise',performance.now()<toastUntil);el.classList.toggle('visible',(!!state.near||performance.now()<toastUntil)&&movingAllowed()&&!companion.action);if(state.near){if(performance.now()>=toastUntil)$('nearbyText').textContent=state.near.type==='final'?'Buka kejutan ulang tahun ♡':state.near.type==='fountain'?'Dengar bisikan air mancur ✨':state.near.type==='secretFlower'?'Bunga emas rahasia ✧':state.near.type==='gardenFlower'?(state.near.fresh?'Discover Memory 🌸':'Baca kenangan ini ♡'):state.near.type==='bench'?'Duduk di bangku bersama Hael ♡':state.near.type==='hael'?'Sapa Hael ♡':state.near.type==='bunny'?'Elus kelinci kecil 🐰':'Baca pesan hati kenangan ♡';$('interact').textContent=state.near.type==='final'?'🎁 Buka hadiah':state.near.type==='fountain'?'✨ Dengarkan':state.near.type==='secretFlower'?'🌸 Buka bunga emas':state.near.type==='gardenFlower'?(state.near.fresh?'🌸 Discover':'🌸 Baca kenangan'):state.near.type==='bench'?'🪑 Duduk':state.near.type==='hael'?'Hael ♡':state.near.type==='bunny'?'🐰 Elus kelinci':'♡ Ambil hati';$('interact').style.display='block';}else $('interact').style.display='none';}
+     function updateNearby(){state.near=nearest();const el=$('nearby');el.classList.toggle('surprise',performance.now()<toastUntil);el.classList.toggle('visible',(!!state.near||performance.now()<toastUntil)&&movingAllowed()&&!companion.action&&!catchGame);if(state.near){if(performance.now()>=toastUntil)$('nearbyText').textContent=state.near.type==='final'?'Buka kejutan ulang tahun ♡':state.near.type==='fountain'?'Dengar bisikan air mancur ✨':state.near.type==='secretFlower'?'Bunga emas rahasia ✧':state.near.type==='gardenFlower'?(state.near.fresh?'Discover Memory 🌸':'Baca kenangan ini ♡'):state.near.type==='bench'?'Duduk di bangku bersama Hael ♡':state.near.type==='hael'?'Sapa Hael ♡':state.near.type==='bunny'?'Elus kelinci kecil 🐰':'Baca pesan hati kenangan ♡';$('interact').textContent=state.near.type==='final'?'🎁 Buka hadiah':state.near.type==='fountain'?'✨ Dengarkan':state.near.type==='secretFlower'?'🌸 Buka bunga emas':state.near.type==='gardenFlower'?(state.near.fresh?'🌸 Discover':'🌸 Baca kenangan'):state.near.type==='bench'?'🪑 Duduk':state.near.type==='hael'?'Hael ♡':state.near.type==='bunny'?'🐰 Elus kelinci':'♡ Ambil hati';$('interact').style.display='block';}else $('interact').style.display='none';}
         function interact(item=nearest()){if(!movingAllowed()||performance.now()/1000<bunny.petUntil||(companion.action&&companion.action.kind!=='holdOn'&&!(companion.action?.kind==='sit'&&item?.type==='bench')))return;if(!item){beep(260,.12,0,'triangle',.012);toast('Dekati hati yang bercahaya, lalu sentuh ♡');return;}if(item.type==='secretFlower'){startSecretCinematic();return;}if(item.type==='gardenFlower'){openGardenMemory(item.index,item.fresh);return;}if(item.type==='bench'){if(companion.action?.kind==='sit')releaseSitAction();else startSitAction();return;}if(item.type==='hael'){openCompanionMenu();return;}if(item.type==='bunny'){bunny.petUntil=performance.now()/1000+1.6;avatar.moving=false;keys.clear();joystick=[0,0];knob.style.transform='translate(0,0)';runHeld=false;playBunny();if(cfg.bunnyMessages?.length)toast(cfg.bunnyMessages[bunnyMessage++%cfg.bunnyMessages.length]);return;}if(item.type==='fountain'){playFountain();if(cfg.fountainMessages?.length)toast(cfg.fountainMessages[fountainMessage++%cfg.fountainMessages.length]);return;}if(item.type==='final'){if(state.collected.length===5){finalePending=true;$('modalSeal').textContent='🎁';$('modalLabel').textContent='A little surprise';$('modalTitle').textContent=cfg.from+' menunggumu ♡';$('modalBody').textContent=cfg.haelGreeting;$('continueBtn').textContent='Buka hadiah ulang tahun ♡';const questions=$('haelQuestions');questions.replaceChildren();for(const {question,answer} of cfg.haelQuestions||[]){const button=document.createElement('button');button.type='button';button.textContent=question;button.setAttribute('aria-pressed','false');button.addEventListener('click',()=>{for(const other of questions.children)other.setAttribute('aria-pressed',String(other===button));$('modalBody').textContent=answer;playBunny();});questions.append(button);}questions.hidden=!questions.children.length;playChime();openDialog('modal','continueBtn');}else{beep(330,.18,0,'triangle',.02);toast('Masih ada '+(5-state.collected.length)+' hati yang perlu '+cfg.player+' temukan ♡');}return;}if(item.type!=='heart'||!Number.isInteger(item.index)||item.index<0||item.index>=cfg.total||state.collected.includes(item.index)||Math.hypot(avatar.x-cfg.heartPositions[item.index][0],avatar.z-cfg.heartPositions[item.index][1])>=4)return;state.collected.push(item.index);state.collected.sort();save();updateQuest();const slot=$('heartSlots').children[item.index];slot.classList.remove('just-collected');void slot.offsetWidth;slot.classList.add('just-collected');playChime();const memory=cfg.memories[item.index];$('modalSeal').textContent=memory.icon;$('modalLabel').textContent='Heart '+(item.index+1)+' of 5 · A letter from '+cfg.from;$('modalTitle').textContent=memory.title;$('modalBody').textContent=memory.text;$('haelQuestions').hidden=true;$('continueBtn').textContent=state.collected.length===5?'Cari kejutan terakhir ♡':'Lanjut petualangan ♡';openDialog('modal','continueBtn');updateNearby();}
      function openDialog(id,button){returnFocus=document.activeElement;state.modal=true;if(id==='modal'){$('hugBtn').hidden=!finalePending;const heart=/^Heart ([1-5]) of 5/.exec($('modalLabel').textContent);$('haelPortrait').src=heart?'hael-said-'+heart[1]+'.webp':'hael-said.webp';$('memoryPhoto').hidden=!heart;if(heart){const memory=cfg.memories[Number(heart[1])-1],image=$('memoryImage');$('photoPlaceholder').textContent='Kenangan '+heart[1]+' ♡';image.hidden=true;image.alt='Foto kenangan: '+memory.title;image.removeAttribute('src');if(memory.photo){image.onerror=()=>{image.hidden=true};image.onload=()=>{image.hidden=false};image.src=memory.photo;}}}if(id==='end')$('couplePhoto').hidden=!$('cakePreview').classList.contains('blown');$(id).classList.remove('off');$(button).focus();}
    function restoreFocus(){if(returnFocus&&returnFocus.isConnected&&returnFocus.getClientRects().length)returnFocus.focus();else $('helpBtn').focus();returnFocus=null;}
@@ -1035,18 +1230,18 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
      $('answerHaelBtn').addEventListener('click',()=>{if(!blowScene||blowScene.answered||performance.now()/1000-blowScene.start<4.1)return;blowScene.answered=true;blowScene.start=performance.now()/1000-4.1;$('answerHaelBtn').hidden=true;$('blowCaption').textContent=cfg.candleConversation?.[1]||cfg.player+': Terima kasih ♡';playChime();});
       function closeEnd(){closeDialog('end',syncMusic);}
     $('closeEndBtn').addEventListener('click',closeEnd);
-    function openBook(){if(!movingAllowed())return;const pages=$('bookPages');pages.replaceChildren();const first=state.collected[0];$('bookLetter').textContent=first===undefined?'Belum ada kenangan. Temukan hati pertama di sepanjang jalan ♡':cfg.memories[first].title+'\n\n'+cfg.memories[first].text;cfg.memories.forEach((memory,i)=>{const button=document.createElement('button');button.className='book-page';button.type='button';button.disabled=!state.collected.includes(i);button.textContent=button.disabled?'♡ '+(i+1)+' · Terkunci':memory.icon+' '+(i+1);button.setAttribute('aria-label',button.disabled?'Kenangan '+(i+1)+' terkunci':'Baca '+memory.title);button.setAttribute('aria-pressed',String(i===first));button.addEventListener('click',()=>{pages.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed','false');button.setAttribute('aria-pressed','true');$('bookLetter').textContent=memory.title+'\n\n'+memory.text;});pages.append(button);});openDialog('book','closeBookBtn');}
+    function openBook(){if(!movingAllowed()||catchGame||catchEnding)return;const pages=$('bookPages');pages.replaceChildren();const first=state.collected[0];$('bookLetter').textContent=first===undefined?'Belum ada kenangan. Temukan hati pertama di sepanjang jalan ♡':cfg.memories[first].title+'\n\n'+cfg.memories[first].text;cfg.memories.forEach((memory,i)=>{const button=document.createElement('button');button.className='book-page';button.type='button';button.disabled=!state.collected.includes(i);button.textContent=button.disabled?'♡ '+(i+1)+' · Terkunci':memory.icon+' '+(i+1);button.setAttribute('aria-label',button.disabled?'Kenangan '+(i+1)+' terkunci':'Baca '+memory.title);button.setAttribute('aria-pressed',String(i===first));button.addEventListener('click',()=>{pages.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed','false');button.setAttribute('aria-pressed','true');$('bookLetter').textContent=memory.title+'\n\n'+memory.text;});pages.append(button);});openDialog('book','closeBookBtn');}
     function closeBook(){closeDialog('book');}
     $('bookBtn').addEventListener('click',openBook);$('closeBookBtn').addEventListener('click',closeBook);
     let photoFocus=null,photoRequested=false;
-    function openPhoto(){if(!movingAllowed())return;photoFocus=document.activeElement;state.photo=true;avatar.moving=false;keys.clear();joystick=[0,0];knob.style.transform='translate(0,0)';runHeld=false;$('hud').classList.add('hidden');$('photoControls').hidden=false;$('savePhotoBtn').focus();}
+    function openPhoto(){if(!movingAllowed()||catchGame||catchEnding)return;photoFocus=document.activeElement;state.photo=true;avatar.moving=false;keys.clear();joystick=[0,0];knob.style.transform='translate(0,0)';runHeld=false;$('hud').classList.add('hidden');$('photoControls').hidden=false;$('savePhotoBtn').focus();}
     function closePhoto(){state.photo=false;photoRequested=false;$('photoControls').hidden=true;$('hud').classList.remove('hidden');(photoFocus?.isConnected?photoFocus:$('photoBtn')).focus();photoFocus=null;}
     $('photoBtn').addEventListener('click',openPhoto);$('closePhotoBtn').addEventListener('click',closePhoto);$('savePhotoBtn').addEventListener('click',()=>{photoRequested=true;$('photoStatus').textContent='Menyiapkan foto…';});
     // ponytail: foto mengikuti resolusi layar; naikkan ukuran render canvas jika butuh ekspor resolusi tinggi.
     function savePhoto(){const {width:w,height:h}=canvas,pixels=new Uint8Array(w*h*4);gl.readPixels(0,0,w,h,gl.RGBA,gl.UNSIGNED_BYTE,pixels);const picture=document.createElement('canvas');picture.width=w;picture.height=h;const ctx=picture.getContext('2d');if(!ctx)throw Error('Canvas 2D tidak tersedia');const bg=ctx.createLinearGradient(0,0,0,h);bg.addColorStop(0,'#d2a4ca');bg.addColorStop(.45,'#f1c1d4');bg.addColorStop(.7,'#f7d8cb');bg.addColorStop(1,'#b8a48f');ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);const image=ctx.createImageData(w,h);for(let y=0;y<h;y++)image.data.set(pixels.subarray((h-1-y)*w*4,(h-y)*w*4),y*w*4);const layer=document.createElement('canvas');layer.width=w;layer.height=h;layer.getContext('2d').putImageData(image,0,0);ctx.drawImage(layer,0,0);picture.toBlob(blob=>{if(!blob){$('photoStatus').textContent='Foto gagal dibuat.';return;}const url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='little-universe-'+Date.now()+'.png';link.click();setTimeout(()=>URL.revokeObjectURL(url),60000);$('photoStatus').textContent='Foto tersimpan.';},'image/png');}
         $('replayBtn').addEventListener('click',()=>{state.collected=[];save();resetCompanion();updateQuest();avatar.x=0;avatar.z=18;avatar.yaw=0;avatar.jump=0;avatar.jumpVelocity=0;bunny.x=1.4;bunny.z=19.1;bunny.celebrate=0;bunny.petUntil=0;hugScene=null;blowScene=null;state.hug=false;state.blow=false;$('couplePhoto').hidden=true;$('sceneCake').hidden=true;$('blowWind').hidden=true;$('blowCaption').hidden=true;$('answerHaelBtn').hidden=true;$('app').classList.remove('hugging','blowing');closeEnd();toast('Petualangan dimulai lagi! ♡');});
    $('helpBtn').addEventListener('click',()=>toast(cfg.help));
-      function syncMusic(){const music=$('music'),file=state.ended||state.blow||gardenScene?.kind==='secret'||(gardenState.secretDone&&avatar.z<-111)?cfg.musicGift:cfg.musicGame;if(music.getAttribute('src')!==(file||null)){music.pause();if(file)music.src=file;else{music.removeAttribute('src');music.load();}}music.volume=.20;if(!state.sound||!state.started||!file){music.pause();return;}music.play().catch(()=>{});}
+      function syncMusic(){const music=$('music'),file=state.ended||state.blow||catchEnding||gardenScene?.kind==='secret'||(gardenState.secretDone&&avatar.z<-111)?cfg.musicGift:cfg.musicGame;if(music.getAttribute('src')!==(file||null)){music.pause();if(file)music.src=file;else{music.removeAttribute('src');music.load();}}music.volume=.20;if(!state.sound||!state.started||!file){music.pause();return;}music.play().catch(()=>{});}
    $('soundBtn').addEventListener('click',()=>toggleSound());
     // ===== Opening: amplop, surat typewriter, lalu portal ke game =====
     const openingDefaults={title:'Amaw’s Little Universe',subtext:'Of all the universes, I’m glad we exist in the same one.',eyebrow:'A little world, made with love',greeting:'Hai, Amaw,',lines:['Aku mungkin belum bisa memberikan seluruh dunia untukmu.','Jadi, aku membuatkan satu dunia kecil yang hanya menjadi milik kita berdua.','Mau menjelajahinya bersamaku?'],signoff:'— Hael ♡',enter:'Enter Our Universe ✧',cont:'Continue Our Journey',hint:'Tap the letter to open ♡'};
@@ -1116,14 +1311,15 @@ if(pose.armAngles&&part.endsWith('Arm')&&pose.armAngles[side]!==undefined)angle=
          if(avatar.moving){x/=Math.max(1,mag);z/=Math.max(1,mag);const speed=(keys.has('shift')||runHeld?9.3:5.7),nextX=Math.max(-38,Math.min(38,avatar.x+x*speed*dt)),nextZ=Math.max(companion.finaleDone?-150:-112.5,Math.min(23,avatar.z+z*speed*dt)),blocked=crossedHurdle(avatar.z,nextZ,avatar.jump,nextX,nextZ);if(blocked!==null){avatar.z=blocked+(z<0?.56:-.56);avatar.x=nextX;if(now-lastBump>850){lastBump=now;beep(205,.12,0,'triangle',.018);toast('Lompat atau lewat samping kayu ⤴');}}else{avatar.x=nextX;avatar.z=nextZ;if(!companion.finaleDone&&nextZ<=-112.5&&z<0&&now-lastBump>2500){lastBump=now;beep(205,.12,0,'triangle',.018);toast('Gerbangnya masih tertutup... selesaikan kejutan di jembatan dulu ♡');}}const previousStep=Math.floor(avatar.step/Math.PI);avatar.step+=dt*(keys.has('shift')||runHeld?16:11);if(Math.floor(avatar.step/Math.PI)!==previousStep&&avatar.jump===0)playFootstep(now/1000,previousStep);let dest=Math.atan2(-x,-z);let d=((dest-avatar.yaw+Math.PI*3)%(Math.PI*2))-Math.PI;avatar.yaw+=d*Math.min(1,dt*10);}
        mapTick+=dt;if(mapTick>.16){drawMap();updateNearby();mapTick=0;}
      }
-      updateGarden(dt,now/1000);updateCompanion(dt,now/1000);const buddyTarget=state.collected.length===5?{x:2.6,z:-101}:bunnyTarget(now/1000),distance=Math.hypot(buddyTarget.x-bunny.x,buddyTarget.z-bunny.z);if(state.collected.length===5&&distance>.05){const step=Math.min(distance,dt*15);bunny.x+=(buddyTarget.x-bunny.x)/distance*step;bunny.z+=(buddyTarget.z-bunny.z)/distance*step;bunny.step+=dt*16;}else{const follow=Math.min(1,dt*(now/1000<bunny.petUntil?8:5));bunny.x+=(buddyTarget.x-bunny.x)*follow;bunny.z+=(buddyTarget.z-bunny.z)*follow;if(avatar.moving)bunny.step+=dt*13;}
+      updateCatchLove(dt,now/1000);updateGarden(dt,now/1000);updateCompanion(dt,now/1000);const buddyTarget=state.collected.length===5?{x:2.6,z:-101}:bunnyTarget(now/1000),distance=Math.hypot(buddyTarget.x-bunny.x,buddyTarget.z-bunny.z);if(state.collected.length===5&&distance>.05){const step=Math.min(distance,dt*15);bunny.x+=(buddyTarget.x-bunny.x)/distance*step;bunny.z+=(buddyTarget.z-bunny.z)/distance*step;bunny.step+=dt*16;}else{const follow=Math.min(1,dt*(now/1000<bunny.petUntil?8:5));bunny.x+=(buddyTarget.x-bunny.x)*follow;bunny.z+=(buddyTarget.z-bunny.z)*follow;if(avatar.moving)bunny.step+=dt*13;}
     const t=now/1000,aspect=canvas.width/canvas.height;
-      if(!state.started&&!reducedMotion.matches)camYaw+=dt*.045;const eye=gardenScene?.kind==='secret'?(()=>{const mx=(avatar.x+companion.x)/2,mz=(avatar.z+companion.z)/2,a=reducedMotion.matches?2.2:2.2+(t-gardenScene.start)*.42;return[mx+Math.sin(a)*6.8,2.6,mz+Math.cos(a)*6.8];})():gardenScene?.kind==='intro'?(()=>{const ne=[avatar.x+Math.sin(camYaw)*camDist,6.2+(camDist-10)*.18,avatar.z+Math.cos(camYaw)*camDist];if(reducedMotion.matches)return ne;const k=Math.sin(Math.min(1,ease(0,4.6,t-gardenScene.start))*Math.PI);return[ne[0]+(avatar.x+3.8-ne[0])*k,ne[1]+(3.1-ne[1])*k,ne[2]+(avatar.z+7.6-ne[2])*k];})():hugScene?[.68+(reducedMotion.matches?0:Math.sin((t-hugScene.start)*.65)*.35),3.2,-96.5]:blowScene?[.1,3.2,-96+1.05*blowApproach(t)]:[avatar.x+Math.sin(camYaw)*camDist,6.2+(camDist-10)*.18,avatar.z+Math.cos(camYaw)*camDist],target=gardenScene?.kind==='secret'?[(avatar.x+companion.x)/2,1.55,(avatar.z+companion.z)/2]:gardenScene?.kind==='intro'?(()=>{const nt=[avatar.x,1.55,avatar.z-4];if(reducedMotion.matches)return nt;const k=Math.sin(Math.min(1,ease(0,4.6,t-gardenScene.start))*Math.PI);return[nt[0]+(0-nt[0])*k,nt[1]+(3.4-nt[1])*k,nt[2]+(-134-nt[2])*k];})():hugScene?[.68,1.95,-102.5]:blowScene?[.1,1.95,-102.5+1.05*blowApproach(t)]:[avatar.x,1.55,avatar.z-4.0];
-      if(companion.camBlend>0.001&&!hugScene&&!blowScene){const mx=(avatar.x+companion.x)/2,mz=(avatar.z+companion.z)/2;let px=-(companion.z-avatar.z),pz=(companion.x-avatar.x);const pl=Math.hypot(px,pz)||1;px/=pl;pz/=pl;const sgn=(eye[0]-mx)*px+(eye[2]-mz)*pz>=0?1:-1;const ce=[mx+px*sgn*6.3,2.35,mz+pz*sgn*6.3],ct=[mx,1.85,mz];for(let i=0;i<3;i++){eye[i]+=(ce[i]-eye[i])*companion.camBlend;target[i]+=(ct[i]-target[i])*companion.camBlend;}}const vp=m4mul(m4persp(Math.PI/3.25,aspect,.07,265),lookAt(eye,target));const project=(x,y,z)=>{const px=vp[0]*x+vp[4]*y+vp[8]*z+vp[12],py=vp[1]*x+vp[5]*y+vp[9]*z+vp[13],w=vp[3]*x+vp[7]*y+vp[11]*z+vp[15];return w>0&&Math.abs(px)<w&&Math.abs(py)<w?[(px/w*.5+.5)*canvas.clientWidth,(.5-py/w*.5)*canvas.clientHeight]:null;};const label=$('nameTag'),namePoint=project(avatar.x,3.45,avatar.z);label.hidden=!state.started||state.photo||state.hug||state.blow||!namePoint;if(!label.hidden){label.style.left=namePoint[0]+'px';label.style.top=namePoint[1]+'px';}haelScreen=project(companion.x,2.2,companion.z);bunnyScreen=project(bunny.x,1.0,bunny.z);companion.headScreen=project((avatar.x+companion.x)/2,3.1,(avatar.z+companion.z)/2);{const bubble=$('companionBubble');if(!bubble.hidden){const bp=project(companion.x,4.05,companion.z);if(bp){bubble.style.display='';bubble.style.left=Math.max(122,Math.min(canvas.clientWidth-122,bp[0]))+'px';bubble.style.top=Math.max(124,bp[1]-10)+'px';}else bubble.style.display='none';}if(companionMenuOpen&&!matchMedia('(max-width:700px)').matches){const mp=project(companion.x,3.95,companion.z),menu=$('companionMenu');if(mp){menu.style.left=Math.max(104,Math.min(canvas.clientWidth-104,mp[0]))+'px';menu.style.top=Math.max(Math.min((menu.offsetHeight||260)+10,canvas.clientHeight-10),Math.min(canvas.clientHeight-10,mp[1]-12))+'px';}else{menu.style.left='50%';menu.style.top='50%';}}}gardenGateScreen=project(0,5.2,-112);gardenTreeScreen=project(GARDEN_TREE.x,6.8,GARDEN_TREE.z);{const gl=$('gardenLabel');const gp=avatar.z<-100&&!gardenScene&&!hugScene&&!blowScene&&!state.modal?project(0,5.5,-112):null;gl.hidden=!gp;if(gp&&!gl.hidden){gl.style.left=gp[0]+'px';gl.style.top=gp[1]+'px';}for(const f of gardenFlowers){f.screen=project(f.x,1.3,f.z);if(f.found||!f.screen||!gardenInZone){f.glowEl.hidden=true;}else{f.glowEl.hidden=false;f.glowEl.style.left=f.screen[0]+'px';f.glowEl.style.top=f.screen[1]+'px';}}secretScreen=gardenSecretAvailable()?project(GARDEN_SECRET.x,1.6,GARDEN_SECRET.z):null;gardenSecretGlow.hidden=!secretScreen||!gardenInZone;if(secretScreen&&!gardenSecretGlow.hidden){gardenSecretGlow.style.left=secretScreen[0]+'px';gardenSecretGlow.style.top=secretScreen[1]+'px';}const fliesEl=$('gardenFlies');fliesEl.style.display=gardenInZone?'':'none';if(gardenInZone&&!reducedMotion.matches){for(const fly of gardenFlies){const wx=fly.ax+Math.sin(t*fly.sp+fly.ph)*fly.r,wz=fly.az+Math.cos(t*fly.sp*.8+fly.ph)*fly.r*1.4,wy=1.1+Math.sin(t*1.3+fly.ph*2)*.5;const sp=project(wx,wy,wz);fly.el.style.display=sp?'':'none';if(sp){fly.el.style.left=sp[0]+'px';fly.el.style.top=sp[1]+'px';}}}}const cake=$('sceneCake'),cakePoint=null;cake.hidden=!cakePoint;if(cakePoint){cake.style.left=cakePoint[0]+'px';cake.style.top=cakePoint[1]+'px';}const windEl=$('blowWind');if(!windEl.hidden){const mouth=project(avatar.x+.31+blowPose(t)*.36,2.75-blowPose(t)*.10,avatar.z),flame=project(cakeX,candleY+.06,cakeZ);if(mouth&&flame){windEl.setAttribute('viewBox',`0 0 ${canvas.clientWidth} ${canvas.clientHeight}`);[...windEl.children].forEach((path,i)=>{const offset=(i-1)*3;path.setAttribute('d',`M ${mouth[0]} ${mouth[1]+offset} Q ${(mouth[0]+flame[0])/2} ${mouth[1]+offset-4} ${flame[0]} ${flame[1]+offset*.4}`);});}else windEl.hidden=true;}heartScreens=cfg.heartPositions.map(([x,z],i)=>{const el=heartGlows[i],p=state.collected.includes(i)||!state.started||state.hug||state.blow?null:project(x,2.5,z);el.hidden=!p;if(p){el.style.left=p[0]+'px';el.style.top=p[1]+'px';}return p;});gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniformMatrix4fv(loc.vp,false,vp);gl.uniform3fv(loc.eye,eye);
-           if(gardenScene){renderMesh(sceneMesh,id);drawGardenDynamics(t);avatarDraw(t);bunnyDraw(t);haelDraw(t);if(gardenScene.kind==='secret'&&gardenScene.embrace>0&&(!characters.amaw||!characters.hael))hugArms(t,gardenScene.embrace);}
+      if(!state.started&&!reducedMotion.matches)camYaw+=dt*.045;const eye=catchEnding?(()=>{const mx=(avatar.x+companion.x)/2,mz=(avatar.z+companion.z)/2,a=reducedMotion.matches?catchEnding.camA0:catchEnding.camA0+(t-catchEnding.start)*.35;return[mx+Math.sin(a)*6.2,2.4,mz+Math.cos(a)*6.2];})():gardenScene?.kind==='secret'?(()=>{const mx=(avatar.x+companion.x)/2,mz=(avatar.z+companion.z)/2,a=reducedMotion.matches?2.2:2.2+(t-gardenScene.start)*.42;return[mx+Math.sin(a)*6.8,2.6,mz+Math.cos(a)*6.8];})():gardenScene?.kind==='intro'?(()=>{const ne=[avatar.x+Math.sin(camYaw)*camDist,6.2+(camDist-10)*.18,avatar.z+Math.cos(camYaw)*camDist];if(reducedMotion.matches)return ne;const k=Math.sin(Math.min(1,ease(0,4.6,t-gardenScene.start))*Math.PI);return[ne[0]+(avatar.x+3.8-ne[0])*k,ne[1]+(3.1-ne[1])*k,ne[2]+(avatar.z+7.6-ne[2])*k];})():hugScene?[.68+(reducedMotion.matches?0:Math.sin((t-hugScene.start)*.65)*.35),3.2,-96.5]:blowScene?[.1,3.2,-96+1.05*blowApproach(t)]:[avatar.x+Math.sin(camYaw)*camDist,6.2+(camDist-10)*.18,avatar.z+Math.cos(camYaw)*camDist],target=catchEnding?[(avatar.x+companion.x)/2,1.5,(avatar.z+companion.z)/2]:gardenScene?.kind==='secret'?[(avatar.x+companion.x)/2,1.55,(avatar.z+companion.z)/2]:gardenScene?.kind==='intro'?(()=>{const nt=[avatar.x,1.55,avatar.z-4];if(reducedMotion.matches)return nt;const k=Math.sin(Math.min(1,ease(0,4.6,t-gardenScene.start))*Math.PI);return[nt[0]+(0-nt[0])*k,nt[1]+(3.4-nt[1])*k,nt[2]+(-134-nt[2])*k];})():hugScene?[.68,1.95,-102.5]:blowScene?[.1,1.95,-102.5+1.05*blowApproach(t)]:[avatar.x,1.55,avatar.z-4.0];
+      if(companion.camBlend>0.001&&!hugScene&&!blowScene&&!catchEnding){const mx=(avatar.x+companion.x)/2,mz=(avatar.z+companion.z)/2;let px=-(companion.z-avatar.z),pz=(companion.x-avatar.x);const pl=Math.hypot(px,pz)||1;px/=pl;pz/=pl;const sgn=(eye[0]-mx)*px+(eye[2]-mz)*pz>=0?1:-1;const ce=[mx+px*sgn*6.3,2.35,mz+pz*sgn*6.3],ct=[mx,1.85,mz];for(let i=0;i<3;i++){eye[i]+=(ce[i]-eye[i])*companion.camBlend;target[i]+=(ct[i]-target[i])*companion.camBlend;}}const vp=m4mul(m4persp(Math.PI/3.25,aspect,.07,265),lookAt(eye,target));const project=(x,y,z)=>{const px=vp[0]*x+vp[4]*y+vp[8]*z+vp[12],py=vp[1]*x+vp[5]*y+vp[9]*z+vp[13],w=vp[3]*x+vp[7]*y+vp[11]*z+vp[15];return w>0&&Math.abs(px)<w&&Math.abs(py)<w?[(px/w*.5+.5)*canvas.clientWidth,(.5-py/w*.5)*canvas.clientHeight]:null;};const label=$('nameTag'),namePoint=project(avatar.x,3.45,avatar.z);label.hidden=!state.started||state.photo||state.hug||state.blow||!namePoint;if(!label.hidden){label.style.left=namePoint[0]+'px';label.style.top=namePoint[1]+'px';}haelScreen=project(companion.x,2.2,companion.z);bunnyScreen=project(bunny.x,1.0,bunny.z);companion.headScreen=project((avatar.x+companion.x)/2,3.1,(avatar.z+companion.z)/2);{const bubble=$('companionBubble');if(!bubble.hidden){const bp=project(companion.x,4.05,companion.z);if(bp){bubble.style.display='';bubble.style.left=Math.max(122,Math.min(canvas.clientWidth-122,bp[0]))+'px';bubble.style.top=Math.max(124,bp[1]-10)+'px';}else bubble.style.display='none';}if(companionMenuOpen&&!matchMedia('(max-width:700px)').matches){const mp=project(companion.x,3.95,companion.z),menu=$('companionMenu');if(mp){menu.style.left=Math.max(104,Math.min(canvas.clientWidth-104,mp[0]))+'px';menu.style.top=Math.max(Math.min((menu.offsetHeight||260)+10,canvas.clientHeight-10),Math.min(canvas.clientHeight-10,mp[1]-12))+'px';}else{menu.style.left='50%';menu.style.top='50%';}}}gardenGateScreen=project(0,5.2,-112);gardenTreeScreen=project(GARDEN_TREE.x,6.8,GARDEN_TREE.z);{const gl=$('gardenLabel');const gp=avatar.z<-100&&!gardenScene&&!hugScene&&!blowScene&&!state.modal?project(0,5.5,-112):null;gl.hidden=!gp;if(gp&&!gl.hidden){gl.style.left=gp[0]+'px';gl.style.top=gp[1]+'px';}for(const f of gardenFlowers){f.screen=project(f.x,1.3,f.z);if(f.found||!f.screen||!gardenInZone){f.glowEl.hidden=true;}else{f.glowEl.hidden=false;f.glowEl.style.left=f.screen[0]+'px';f.glowEl.style.top=f.screen[1]+'px';}}secretScreen=gardenSecretAvailable()?project(GARDEN_SECRET.x,1.6,GARDEN_SECRET.z):null;gardenSecretGlow.hidden=!secretScreen||!gardenInZone;if(secretScreen&&!gardenSecretGlow.hidden){gardenSecretGlow.style.left=secretScreen[0]+'px';gardenSecretGlow.style.top=secretScreen[1]+'px';}const fliesEl=$('gardenFlies');fliesEl.style.display=gardenInZone?'':'none';if(gardenInZone&&!reducedMotion.matches){for(const fly of gardenFlies){const wx=fly.ax+Math.sin(t*fly.sp+fly.ph)*fly.r,wz=fly.az+Math.cos(t*fly.sp*.8+fly.ph)*fly.r*1.4,wy=1.1+Math.sin(t*1.3+fly.ph*2)*.5;const sp=project(wx,wy,wz);fly.el.style.display=sp?'':'none';if(sp){fly.el.style.left=sp[0]+'px';fly.el.style.top=sp[1]+'px';}}}}if(catchGame&&catchGame.phase==='playing'){for(const h of catchGame.hearts){h.screen=project(h.x,h.y,h.z);if(h.el){if(h.screen){h.el.hidden=false;h.el.style.left=h.screen[0]+'px';h.el.style.top=h.screen[1]+'px';}else h.el.hidden=true;}}}const cake=$('sceneCake'),cakePoint=null;cake.hidden=!cakePoint;if(cakePoint){cake.style.left=cakePoint[0]+'px';cake.style.top=cakePoint[1]+'px';}const windEl=$('blowWind');if(!windEl.hidden){const mouth=project(avatar.x+.31+blowPose(t)*.36,2.75-blowPose(t)*.10,avatar.z),flame=project(cakeX,candleY+.06,cakeZ);if(mouth&&flame){windEl.setAttribute('viewBox',`0 0 ${canvas.clientWidth} ${canvas.clientHeight}`);[...windEl.children].forEach((path,i)=>{const offset=(i-1)*3;path.setAttribute('d',`M ${mouth[0]} ${mouth[1]+offset} Q ${(mouth[0]+flame[0])/2} ${mouth[1]+offset-4} ${flame[0]} ${flame[1]+offset*.4}`);});}else windEl.hidden=true;}heartScreens=cfg.heartPositions.map(([x,z],i)=>{const el=heartGlows[i],p=state.collected.includes(i)||!state.started||state.hug||state.blow?null:project(x,2.5,z);el.hidden=!p;if(p){el.style.left=p[0]+'px';el.style.top=p[1]+'px';}return p;});gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniformMatrix4fv(loc.vp,false,vp);gl.uniform3fv(loc.eye,eye);
+           if(catchEnding){renderMesh(sceneMesh,id);drawGardenDynamics(t);drawCatchEndingHearts(t);avatarDraw(t);bunnyDraw(t);haelDraw(t);drawBouquet(t);if(catchEnding.embrace>0&&(!characters.amaw||!characters.hael))hugArms(t,catchEnding.embrace);}
+      else if(gardenScene){renderMesh(sceneMesh,id);drawGardenDynamics(t);avatarDraw(t);bunnyDraw(t);haelDraw(t);if(gardenScene.kind==='secret'&&gardenScene.embrace>0&&(!characters.amaw||!characters.hael))hugArms(t,gardenScene.embrace);}
       else if(blowScene){const elapsed=t-blowScene.start,amawSpeaks=blowScene.answered&&elapsed<5.9,point=amawSpeaks?project(avatar.x,3.3,-102.5):project(1.3,3.9,-104+blowEmbrace(t)*1.5);if(point){const bubble=$('blowCaption');bubble.style.left=Math.max(135,Math.min(canvas.clientWidth-135,point[0]))+'px';bubble.style.top=Math.max(115,point[1]-16)+'px';}renderMesh(meshes.cylinder,trs(matT(.1,-.12,-102.5),0,0,0,4.3,.16,4.5),'#f5d9df');drawBirthdayCake(t);haelDraw(t);avatarDraw(t);if(blowEmbrace(t)>0&&(!characters.amaw||!characters.hael))hugArms(t,blowEmbrace(t));if(!reducedMotion.matches&&blowScene.extinguished)for(let i=0;i<7;i++){const phase=(t-blowScene.start)*.3+i/7;renderMesh(floatHeart,m4mul(matT(1.35+Math.sin(i*2.8+phase*3)*1.4,.7+(phase%1)*3,-102.5),matS(.11,.11,.11)),'#f58db7');}}
      else if(hugScene){renderMesh(meshes.cylinder,trs(matT(.58,-.12,-102.5),0,0,0,3.7,.16,2.8),'#f5d9df');avatarDraw(t);haelDraw(t);if(!characters.amaw||!characters.hael)hugArms(t);if(!reducedMotion.matches)for(let i=0;i<9;i++){const phase=(t-hugScene.start)*.28+i/9,y=.8+(phase%1)*3.6,x=.58+Math.sin(i*2.4+phase*5)*1.9,size=.13+Math.sin(phase*5+i)*.035;renderMesh(floatHeart,m4mul(matT(x,y,-102.6),matS(size,size,size)),'#ee8db8');}}
-     else{renderMesh(sceneMesh,id);drawGardenDynamics(t);cfg.heartPositions.forEach(([x,z],i)=>{if(state.collected.includes(i))return;const bob=Math.sin(t*2.1+i*1.2)*.19;const root=m4mul(matT(x,2.5+bob,z),matRy(Math.sin(t*.85+i)*.33));renderMesh(floatHeart,m4mul(root,matS(.76,.76,.76)),'#ed5a9d');renderMesh(floatHeart,trs(root,0,0,.035,.49,.49,.49),'#ffdae9');renderMesh(meshes.ball,trs(root,0,-1.7,0,.25,.06,.25),'#eeb7c9');});if(state.collected.length===5){const root=matT(0,2.6+Math.sin(t*2)*.18,-100.9);renderMesh(floatHeart,m4mul(root,matS(1.25,1.25,1.25)),'#fff2c5');renderMesh(floatHeart,trs(root,0,0,.04,.77,.77,.77),'#ed72b0');}if(!companion.finaleDone){renderMesh(floatHeart,m4mul(matT(0,7.7,-101),matS(3.65,3.65,3.65)),'#ffe1ec');renderMesh(floatHeart,m4mul(matT(0,7.7,-100.92),matS(2.95,2.95,2.95)),'#f397c3');}avatarDraw(t);bunnyDraw(t);haelDraw(t);if(!reducedMotion.matches&&t<bunny.petUntil){const rise=1-(bunny.petUntil-t)/1.6;for(const side of [-1,1])renderMesh(floatHeart,m4mul(matT(bunny.x+side*(.22+rise*.25),1.35+rise*1.6,bunny.z),matS(.14,.14,.14)),'#f58db7');}}if(photoRequested){photoRequested=false;try{savePhoto();}catch(e){$('photoStatus').textContent='Foto gagal dibuat: '+e.message;}}
+     else{renderMesh(sceneMesh,id);drawGardenDynamics(t);drawCatchHearts(t);cfg.heartPositions.forEach(([x,z],i)=>{if(state.collected.includes(i))return;const bob=Math.sin(t*2.1+i*1.2)*.19;const root=m4mul(matT(x,2.5+bob,z),matRy(Math.sin(t*.85+i)*.33));renderMesh(floatHeart,m4mul(root,matS(.76,.76,.76)),'#ed5a9d');renderMesh(floatHeart,trs(root,0,0,.035,.49,.49,.49),'#ffdae9');renderMesh(meshes.ball,trs(root,0,-1.7,0,.25,.06,.25),'#eeb7c9');});if(state.collected.length===5){const root=matT(0,2.6+Math.sin(t*2)*.18,-100.9);renderMesh(floatHeart,m4mul(root,matS(1.25,1.25,1.25)),'#fff2c5');renderMesh(floatHeart,trs(root,0,0,.04,.77,.77,.77),'#ed72b0');}if(!companion.finaleDone){renderMesh(floatHeart,m4mul(matT(0,7.7,-101),matS(3.65,3.65,3.65)),'#ffe1ec');renderMesh(floatHeart,m4mul(matT(0,7.7,-100.92),matS(2.95,2.95,2.95)),'#f397c3');}avatarDraw(t);bunnyDraw(t);haelDraw(t);if(!reducedMotion.matches&&t<bunny.petUntil){const rise=1-(bunny.petUntil-t)/1.6;for(const side of [-1,1])renderMesh(floatHeart,m4mul(matT(bunny.x+side*(.22+rise*.25),1.35+rise*1.6,bunny.z),matS(.14,.14,.14)),'#f58db7');}}if(photoRequested){photoRequested=false;try{savePhoto();}catch(e){$('photoStatus').textContent='Foto gagal dibuat: '+e.message;}}
   }
    function resize(){const dpr=Math.min(window.devicePixelRatio||1,1.75),w=Math.max(1,Math.round(canvas.clientWidth*dpr)),h=Math.max(1,Math.round(canvas.clientHeight*dpr));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}}
   drawMap();requestAnimationFrame(tick);
