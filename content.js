@@ -41,6 +41,34 @@ window.CONTENT = {
     'Bagus ya tempatnya? Kapan-kapan kita cari tempat seperti ini buat jalan-jalan berdua.',
     'Coba senyum dulu, cantik. Nah, gitu dong hehe.'
   ],
+  // Dialog spontan Hael sebagai companion. Tambah/edit baris di sini saja.
+  companionDialogues: {
+    idle: [
+      'Kok diem aja? Sini aku temenin.',
+      'Lagi mikirin apa, sayang?'
+    ],
+    walking: [
+      'Mau ke mana? Aku ikut.',
+      'Jalannya pelan-pelan, aku mau lama-lama sama kamu.'
+    ],
+    close: [
+      'Kok cantik banget sih hari ini?',
+      'Sebentar, belum peluk hari ini.'
+    ],
+    talk: [
+      'Aku di sini, sayang.',
+      'Hari ini kamu hebat banget.',
+      'Aku sayang kamu, tau.'
+    ]
+  },
+  headPatLines: [
+    'Pinter banget sayang aku.',
+    'Capek ya? Sini aku elus kepalanya.',
+    'You did well today, sayang.'
+  ],
+  kissLines: [
+    'Muah, sayangku.'
+  ],
   bunnyMessages: [
     'Sepertinya dia nyaman sama kamu.',
     'Dia minta dielus lagi tuh, sayang.',
