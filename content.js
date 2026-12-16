@@ -120,10 +120,10 @@ window.CONTENT = {
   guideWait: 'Aku tunggu di sini ya ♡',
   guideArrived: 'Sampai! Ini tempatnya, sayang ♡',
   memories: [
-    {title:'01 — Your Smile',icon:'🌸',photo:'',text:'Aku suka lihat kamu senyum, apalagi kalau aku yang bikin kamu senyum. Semoga kamu selalu punya banyak alasan untuk bahagia ya, cantik.'},
-    {title:'02 — Our Little Moments',icon:'💗',photo:'',text:'Aku selalu senang menghabiskan waktu sama kamu. Entah itu makan bareng, jalan-jalan, ngobrol, atau sekadar duduk berdua. Hal-hal sederhana seperti itu yang sering bikin aku kangen.'},
-    {title:'03 — Always Here for You',icon:'🧸',photo:'',text:'Kalau suatu hari kamu merasa capek atau ada banyak hal yang kamu pikirkan, jangan lupa cerita sama aku ya, sayang. Kamu nggak harus selalu kuat. Boleh istirahat, boleh manja, dan boleh minta ditemenin.'},
-    {title:'04 — Proud of You',icon:'✨',photo:'',text:'Aku tahu ada banyak hal yang ingin kamu capai. Semoga semua usaha dan kerja keras kamu mendapatkan hasil yang baik. Aku ingin melihat kamu berhasil, bahagia, dan bangga sama diri sendiri. Semangat terus ya, bebe. Aku selalu doakan yang terbaik buat kamu.'},
-    {title:'05 — Our Future',icon:'💌',photo:'',text:'Aku masih punya banyak hal yang ingin aku lakukan sama kamu. Mengunjungi tempat baru, mencoba makanan baru, merayakan hari-hari spesial, atau sekadar menghabiskan waktu bersama tanpa harus memikirkan kapan waktunya pulang. Semoga suatu hari nanti semua itu bisa kita lakukan lebih sering. Happy birthday, sayang. I love you.'}
+    {title:'01 — Your Smile',icon:'🌸',photo:'assets/memories/hati-1.jpg',text:'Aku suka lihat kamu senyum, apalagi kalau aku yang bikin kamu senyum. Semoga kamu selalu punya banyak alasan untuk bahagia ya, cantik.'},
+    {title:'02 — Our Little Moments',icon:'💗',photo:'assets/memories/hati-2.jpg',text:'Aku selalu senang menghabiskan waktu sama kamu. Entah itu makan bareng, jalan-jalan, ngobrol, atau sekadar duduk berdua. Hal-hal sederhana seperti itu yang sering bikin aku kangen.'},
+    {title:'03 — Always Here for You',icon:'🧸',photo:'assets/memories/hati-3.jpg',text:'Kalau suatu hari kamu merasa capek atau ada banyak hal yang kamu pikirkan, jangan lupa cerita sama aku ya, sayang. Kamu nggak harus selalu kuat. Boleh istirahat, boleh manja, dan boleh minta ditemenin.'},
+    {title:'04 — Proud of You',icon:'✨',photo:'assets/memories/hati-4.jpg',text:'Aku tahu ada banyak hal yang ingin kamu capai. Semoga semua usaha dan kerja keras kamu mendapatkan hasil yang baik. Aku ingin melihat kamu berhasil, bahagia, dan bangga sama diri sendiri. Semangat terus ya, bebe. Aku selalu doakan yang terbaik buat kamu.'},
+    {title:'05 — Our Future',icon:'💌',photo:'assets/memories/hati-5.jpg',text:'Aku masih punya banyak hal yang ingin aku lakukan sama kamu. Mengunjungi tempat baru, mencoba makanan baru, merayakan hari-hari spesial, atau sekadar menghabiskan waktu bersama tanpa harus memikirkan kapan waktunya pulang. Semoga suatu hari nanti semua itu bisa kita lakukan lebih sering. Happy birthday, sayang. I love you.'}
   ]
 };
